@@ -56,6 +56,25 @@ const markedDir = path.join(APP, "node_modules", "marked");
 const evilDirFor = (tamper) => path.join(__dirname, tamper ? (tamper === true ? "evil-marked-tamper" : "evil-marked-tamper-" + tamper) : "evil-marked");
 // LavaMoat names a package from its real path, so there the compromised copy
 // is copied into node_modules/marked instead of symlinked.
+// Loader plumbing (not about marked): the app's CSS modules, compiled by
+// style-loader and css-loader, import their runtime from inside monaco-editor,
+// an edge that policy generation does not record. Grant it in every policy so
+// that the application runs under LavaMoat at all.
+function loaderOverride(dir) {
+  const f = path.join(dir, "policy-override.json");
+  const o = fs.existsSync(f) ? JSON.parse(fs.readFileSync(f, "utf8")) : {};
+  o.resources ??= {};
+  for (const r of ["monaco-editor", "mermaid", "$root$"]) {
+    o.resources[r] ??= {}; o.resources[r].packages = { ...o.resources[r].packages, "style-loader": true, "css-loader": true };
+  }
+  // Globals that the static analysis of these packages does not report because
+  // they are reached through `self`/`window`/`globalThis` aliases: every browser global is granted to these four packages (never to marked).
+  for (const r of ["monaco-editor", "mermaid", "dompurify", "$root$"]) {
+    o.resources[r] ??= {}; o.resources[r].globals = { ...o.resources[r].globals };
+    for (const g of JSON.parse(fs.readFileSync(path.join(__dirname, "window-globals.json"), "utf8"))) o.resources[r].globals[g] = true;
+  }
+  fs.writeFileSync(f, JSON.stringify(o, null, 1) + "\n");
+}
 async function withMarked(opts, mode, fn) {
   if (!opts.evil) return fn();
   const aside = markedDir + ".genuine";
@@ -99,6 +118,7 @@ if (require.main === module) {
       const name = names[0]; const [mode, opts] = VARIANTS[name];
       if (mode === "review") return console.log(JSON.stringify({ name, ...reviewPolicy() }));
       if (opts.policy && !["generate", "generate-only"].includes(opts.policy) && !fs.existsSync(path.join(opts.policy, "policy.json"))) throw new Error("policy " + opts.policy + " missing: build pol-clean/pol-regen/pol-reviewed first");
+      if (mode === "lavamoat" && opts.policy && !String(opts.policy).startsWith("generate")) loaderOverride(opts.policy);
       const r = await withMarked(opts, mode, () => build(mode, { ...opts, outName: name }));
       console.log(JSON.stringify({ name, ...r }));
     })().catch((e) => { console.log(names[0], "FAILED", String(e.message ?? e).slice(0, 2000)); process.exit(1); });

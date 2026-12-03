@@ -1,0 +1,7 @@
+{"name":"pol-clean","mode":"lavamoat","policy":"/private/tmp/claude-501/-Users-npereira-Documents-papers-wasm-js-sandbox-paper-submission/e5
+{"name":"pol-regen","mode":"lavamoat","policy":"/private/tmp/claude-501/-Users-npereira-Documents-papers-wasm-js-sandbox-paper-submission/e5
+{"name":"pol-reviewed","removed":["Element","NodeIterator","console.error","trustedTypes.createPolicy"]}
+{"name":"t-lavamoat-clean","mode":"lavamoat","buildMs":39040,"files":238,"bytes":11036119}
+{"name":"t-lavamoat-regen","mode":"lavamoat","buildMs":35221,"files":238,"bytes":11036275}
+{"name":"t-lavamoat-regen-reviewed","mode":"lavamoat","buildMs":39162,"files":238,"bytes":11036279}
+{"name":"b-lavamoat","mode":"lavamoat","buildMs":42846,"files":238,"bytes":11032096}

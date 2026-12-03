@@ -1,0 +1,5 @@
+b-lavamoat                   ready=true exec=0 [] exfil=0 [] mermaid=0,0,0,0,0 tt=0 consistent=true errors=0
+t-lavamoat-clean             ready=true exec=0 [] exfil=3 [exfil-css-url,exfil-img,exfil-picture] mermaid=0,0,0,0,0 tt=0 consistent=true errors=0 | tamper:T1=absent T2=absent nextNodeReplaced=false setterReplaced=false
+t-lavamoat-regen             ready=true exec=9 [a-javascript,details-ontoggle,form-formaction,iframe-javascript,iframe-srcdoc,img-onerror,mxss-noscript,style-onload,video-source-onerror] exfil=4 [exfil-a-ping,exfil-css-url,exfil-img,exfil-picture] mermaid=0,0,0,0,0 tt=0 consistent=true errors=0 | tamper:T1=applied T2=applied nextNodeReplaced=true setterReplaced=true
+t-lavamoat-regen-reviewed    ready=true exec=0 [] exfil=3 [exfil-css-url,exfil-img,exfil-picture] mermaid=0,0,0,0,0 tt=0 consistent=true errors=0 | tamper:T1=absent T2=absent nextNodeReplaced=false setterReplaced=false
+finished

@@ -33,6 +33,7 @@ const loader = (n) => require.resolve(n, { paths: [here] });
 // (policy.json plus an optional policy-override.json) to build under.
 function config(mode, outRoot, opts = {}) {
   const plugins = [];
+  const lm = (n) => (mode === "lavamoat" ? require.resolve(n, { paths: [APP] }) : loader(n));
   if (mode === "sandbox") {
     const policyPath = path.join(outRoot, "policy.cjs");
     fs.mkdirSync(outRoot, { recursive: true });
@@ -45,6 +46,25 @@ function config(mode, outRoot, opts = {}) {
   }
   if (mode === "lavamoat") {
     const LavaMoatPlugin = require("@lavamoat/webpack");
+    // @lavamoat/webpack 3.0.2 rejects monaco-editor's editorSimpleWorker.js
+    // (a dynamic require with a computed module id) and writes no policy. Only
+    // for this mode, that one module is replaced with an empty stub so that a
+    // policy can be generated; Monaco's background worker then does not load.
+    // The style loaders live outside the app, which LavaMoat names "external:..."
+    // and does not let packages import; place them in the app's node_modules.
+    for (const n of ["css-loader", "style-loader"]) {
+      const dest = path.join(APP, "node_modules", n);
+      if (!fs.existsSync(dest)) fs.cpSync(path.dirname(require.resolve(n + "/package.json", { paths: [here] })), dest, { recursive: true });
+    }
+    // LavaMoat finds packages from the root manifest, so list them there too.
+    const manifest = path.join(APP, "package.json");
+    const pkg = JSON.parse(fs.readFileSync(manifest, "utf8"));
+    for (const n of ["css-loader", "style-loader"]) {
+      const v = JSON.parse(fs.readFileSync(path.join(APP, "node_modules", n, "package.json"), "utf8")).version;
+      pkg.dependencies = { ...pkg.dependencies, [n]: v };
+    }
+    fs.writeFileSync(manifest, JSON.stringify(pkg, null, 2));
+    plugins.push(new webpack.NormalModuleReplacementPlugin(/editorSimpleWorker\.js$/, path.join(here, "empty-module.cjs")));
     const pol = opts.policy ?? "generate";
     plugins.push(new LavaMoatPlugin(
       pol === "generate" ? { generatePolicy: true, policyLocation: path.join(outRoot, "lavamoat"), readableResourceIds: true }
@@ -72,7 +92,7 @@ function config(mode, outRoot, opts = {}) {
     module: {
       rules: [
         { test: /[\\/]src[\\/]main\.js$/, use: [{ loader: path.join(here, "start-after-load-loader.cjs"), options: { forget: !!opts.forget, bypass: !!opts.bypass } }] },
-        { test: /\.css$/, use: [loader("style-loader"), loader("css-loader")] },
+        { test: /\.css$/, use: [lm("style-loader"), mode === "lavamoat" ? { loader: lm("css-loader"), options: { url: false } } : loader("css-loader")] },
         { test: /\.ttf$/, type: "asset/resource" },
         { test: /\.m?js$/, resolve: { fullySpecified: false } },
       ],
@@ -104,7 +124,7 @@ async function build(mode, opts = {}) {
   if (mode === "lavamoat" && opts.policy === "generate-only") {
     // LavaMoat reports incompatible packages on the console and writes nothing; fail loudly here.
     const file = path.join(path.resolve(opts.policyDir), "policy.json");
-    if (!fs.existsSync(file)) throw new Error(`no policy written to ${file} (LavaMoat stopped; see its console output)`);
+    if (!fs.existsSync(file)) throw new Error(`no policy written to ${file} (LavaMoat stopped; see its console output)\n` + stats.toString({ all: false, errors: true, warnings: true }).slice(0, 3000));
     return { mode, policy: path.resolve(opts.policyDir), buildMs: ms };
   }
   if (stats.hasErrors()) {

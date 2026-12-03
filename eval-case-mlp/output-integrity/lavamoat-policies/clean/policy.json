@@ -1,0 +1,1166 @@
+{
+  "resources": {
+    "mermaid>@braintree/sanitize-url": {
+      "globals": {
+        "URL": true
+      }
+    },
+    "mermaid>chevrotain>@chevrotain/cst-dts-gen": {
+      "packages": {
+        "mermaid>chevrotain>@chevrotain/gast": true
+      }
+    },
+    "mermaid>chevrotain>@chevrotain/utils": {
+      "globals": {
+        "console": true
+      }
+    },
+    "mermaid>@mermaid-js/parser": {
+      "globals": {
+        "console": true,
+        "exports": true,
+        "module": true,
+        "navigator": true,
+        "performance.now": true,
+        "process": true,
+        "setImmediate": true,
+        "setTimeout": true
+      }
+    },
+    "mermaid>@upsetjs/venn.js": {
+      "globals": {
+        "console.log": true
+      }
+    },
+    "mermaid>chevrotain": {
+      "globals": {
+        "console.log": true,
+        "console.warn": true
+      },
+      "packages": {
+        "mermaid>chevrotain>@chevrotain/cst-dts-gen": true,
+        "mermaid>chevrotain>@chevrotain/gast": true,
+        "mermaid>chevrotain>@chevrotain/regexp-to-ast": true,
+        "mermaid>chevrotain>@chevrotain/utils": true
+      }
+    },
+    "mermaid>cytoscape-cose-bilkent>cose-base": {
+      "globals": {
+        "define": true,
+        "instance.getLongestRowIndex": true,
+        "next": true,
+        "pred1": true,
+        "pred2": true,
+        "processed": true
+      },
+      "packages": {
+        "mermaid>cytoscape-cose-bilkent>cose-base>layout-base": true
+      }
+    },
+    "mermaid>cytoscape-cose-bilkent": {
+      "globals": {
+        "cancelAnimationFrame": true,
+        "cytoscape": true,
+        "define": true,
+        "requestAnimationFrame": true
+      },
+      "packages": {
+        "mermaid>cytoscape-cose-bilkent>cose-base": true
+      }
+    },
+    "mermaid>cytoscape-fcose": {
+      "globals": {
+        "console.log": true,
+        "cytoscape": true,
+        "define": true
+      },
+      "packages": {
+        "mermaid>cytoscape-cose-bilkent>cose-base": true
+      }
+    },
+    "mermaid>cytoscape": {
+      "globals": {
+        "Blob": true,
+        "Float32Array": true,
+        "HTMLElement": true,
+        "Image": true,
+        "MutationObserver": true,
+        "OffscreenCanvas": true,
+        "Path2D": true,
+        "ResizeObserver": true,
+        "TouchEvent": true,
+        "atob": true,
+        "clearTimeout": true,
+        "console.log": true,
+        "console.trace": true,
+        "console.warn": true,
+        "document.activeElement": true,
+        "document.body.appendChild": true,
+        "document.body.removeChild": true,
+        "document.createElement": true,
+        "performance.now": true,
+        "setImmediate": true,
+        "setTimeout": true,
+        "structuredClone": true
+      }
+    },
+    "mermaid>d3>d3-array": {
+      "packages": {
+        "mermaid>d3>d3-array>internmap": true
+      }
+    },
+    "mermaid>d3>d3-axis": {
+      "globals": {
+        "devicePixelRatio": true
+      }
+    },
+    "mermaid>d3>d3-brush": {
+      "globals": {
+        "clearTimeout": true,
+        "navigator.maxTouchPoints": true,
+        "setTimeout": true
+      },
+      "packages": {
+        "mermaid>d3>d3-dispatch": true,
+        "mermaid>d3>d3-drag": true,
+        "mermaid>d3>d3-interpolate": true,
+        "mermaid>d3>d3-selection": true,
+        "mermaid>d3>d3-transition": true
+      }
+    },
+    "mermaid>d3>d3-interpolate": {
+      "globals": {
+        "DOMMatrix": true,
+        "WebKitCSSMatrix": true,
+        "document.createElementNS": true
+      },
+      "packages": {
+        "mermaid>d3>d3-color": true
+      }
+    },
+    "mermaid>d3-sankey": {
+      "packages": {
+        "mermaid>d3>d3-array": true,
+        "mermaid>d3>d3-shape": true
+      }
+    },
+    "mermaid>d3>d3-scale": {
+      "meta": {
+        "webpack-optimization": [
+          "Dependency 'mermaid>d3>d3-array' reexports from 'mermaid>d3>d3-array>internmap' and webpack collapsed that to a direct import."
+        ]
+      },
+      "packages": {
+        "mermaid>d3>d3-array": true,
+        "mermaid>d3>d3-format": true,
+        "mermaid>d3>d3-interpolate": true,
+        "mermaid>d3>d3-time-format": true,
+        "mermaid>d3>d3-time": true,
+        "mermaid>d3>d3-array>internmap": true
+      }
+    },
+    "mermaid>d3>d3-selection": {
+      "globals": {
+        "document.documentElement": true,
+        "document.querySelector": true
+      }
+    },
+    "mermaid>d3>d3-shape": {
+      "packages": {
+        "mermaid>d3>d3-path": true
+      }
+    },
+    "mermaid>d3>d3-time-format": {
+      "packages": {
+        "mermaid>d3>d3-time": true
+      }
+    },
+    "mermaid>d3>d3-time": {
+      "packages": {
+        "mermaid>d3>d3-array": true
+      }
+    },
+    "mermaid>d3>d3-timer": {
+      "globals": {
+        "clearInterval": true,
+        "clearTimeout": true,
+        "performance": true,
+        "requestAnimationFrame": true,
+        "setInterval": true,
+        "setTimeout": true
+      }
+    },
+    "mermaid>d3>d3-transition": {
+      "packages": {
+        "mermaid>d3>d3-color": true,
+        "mermaid>d3>d3-dispatch": true,
+        "mermaid>d3>d3-ease": true,
+        "mermaid>d3>d3-interpolate": true,
+        "mermaid>d3>d3-selection": true,
+        "mermaid>d3>d3-timer": true
+      }
+    },
+    "mermaid>d3>d3-zoom": {
+      "globals": {
+        "SVGElement": true,
+        "clearTimeout": true,
+        "navigator.maxTouchPoints": true,
+        "setTimeout": true
+      },
+      "packages": {
+        "mermaid>d3>d3-dispatch": true,
+        "mermaid>d3>d3-drag": true,
+        "mermaid>d3>d3-interpolate": true,
+        "mermaid>d3>d3-selection": true,
+        "mermaid>d3>d3-transition": true
+      }
+    },
+    "mermaid>d3": {
+      "packages": {
+        "mermaid>d3>d3-array": true,
+        "mermaid>d3>d3-axis": true,
+        "mermaid>d3>d3-brush": true,
+        "mermaid>d3>d3-chord": true,
+        "mermaid>d3>d3-color": true,
+        "mermaid>d3>d3-contour": true,
+        "mermaid>d3>d3-delaunay": true,
+        "mermaid>d3>d3-dispatch": true,
+        "mermaid>d3>d3-drag": true,
+        "mermaid>d3>d3-dsv": true,
+        "mermaid>d3>d3-ease": true,
+        "mermaid>d3>d3-fetch": true,
+        "mermaid>d3>d3-force": true,
+        "mermaid>d3>d3-format": true,
+        "mermaid>d3>d3-geo": true,
+        "mermaid>d3>d3-hierarchy": true,
+        "mermaid>d3>d3-interpolate": true,
+        "mermaid>d3>d3-path": true,
+        "mermaid>d3>d3-polygon": true,
+        "mermaid>d3>d3-quadtree": true,
+        "mermaid>d3>d3-random": true,
+        "mermaid>d3>d3-scale-chromatic": true,
+        "mermaid>d3>d3-scale": true,
+        "mermaid>d3>d3-selection": true,
+        "mermaid>d3>d3-shape": true,
+        "mermaid>d3>d3-time-format": true,
+        "mermaid>d3>d3-time": true,
+        "mermaid>d3>d3-timer": true,
+        "mermaid>d3>d3-transition": true,
+        "mermaid>d3>d3-zoom": true
+      }
+    },
+    "mermaid>dagre-d3-es": {
+      "globals": {
+        "console.log": true
+      },
+      "packages": {
+        "mermaid>dagre-d3-es>lodash-es": true
+      }
+    },
+    "mermaid>dayjs": {
+      "globals": {
+        "define": true
+      }
+    },
+    "dompurify": {
+      "globals": {
+        "console.warn": true
+      }
+    },
+    "mermaid>elkjs": {
+      "globals": {
+        "$doc.documentMode": true,
+        "Worker": true,
+        "console": true,
+        "define": true,
+        "document": true,
+        "navigator.userAgent.toLowerCase": true,
+        "onmessage": "write",
+        "setTimeout": true
+      }
+    },
+    "mermaid>es-toolkit": {
+      "globals": {
+        "AggregateError": true,
+        "Blob": true,
+        "File": true,
+        "structuredClone": true
+      }
+    },
+    "external:../node_modules/css-loader/dist/cjs.js??ruleSet[1].rules[1].use[1]!/private/tmp/claude-501/-Users-npereira-Documents-papers-wasm-js-sandbox-paper-submission/e5973375-f4fa-41b2-9765-3ffbd689ca49/scratchpad/ngrepo/eval-case-mlp/app/node_modules/monaco-editor/esm/vs/base/browser/ui/actionbar/actionbar.css": {
+      "packages": {
+        "external:../node_modules/css-loader/dist/runtime/api.js": true,
+        "external:../node_modules/css-loader/dist/runtime/noSourceMaps.js": true
+      }
+    },
+    "external:../node_modules/css-loader/dist/cjs.js??ruleSet[1].rules[1].use[1]!/private/tmp/claude-501/-Users-npereira-Documents-papers-wasm-js-sandbox-paper-submission/e5973375-f4fa-41b2-9765-3ffbd689ca49/scratchpad/ngrepo/eval-case-mlp/app/node_modules/monaco-editor/esm/vs/base/browser/ui/aria/aria.css": {
+      "packages": {
+        "external:../node_modules/css-loader/dist/runtime/api.js": true,
+        "external:../node_modules/css-loader/dist/runtime/noSourceMaps.js": true
+      }
+    },
+    "external:../node_modules/css-loader/dist/cjs.js??ruleSet[1].rules[1].use[1]!/private/tmp/claude-501/-Users-npereira-Documents-papers-wasm-js-sandbox-paper-submission/e5973375-f4fa-41b2-9765-3ffbd689ca49/scratchpad/ngrepo/eval-case-mlp/app/node_modules/monaco-editor/esm/vs/base/browser/ui/button/button.css": {
+      "packages": {
+        "external:../node_modules/css-loader/dist/runtime/api.js": true,
+        "external:../node_modules/css-loader/dist/runtime/noSourceMaps.js": true
+      }
+    },
+    "external:../node_modules/css-loader/dist/cjs.js??ruleSet[1].rules[1].use[1]!/private/tmp/claude-501/-Users-npereira-Documents-papers-wasm-js-sandbox-paper-submission/e5973375-f4fa-41b2-9765-3ffbd689ca49/scratchpad/ngrepo/eval-case-mlp/app/node_modules/monaco-editor/esm/vs/base/browser/ui/codicons/codicon/codicon-modifiers.css": {
+      "packages": {
+        "external:../node_modules/css-loader/dist/runtime/api.js": true,
+        "external:../node_modules/css-loader/dist/runtime/noSourceMaps.js": true
+      }
+    },
+    "external:../node_modules/css-loader/dist/cjs.js??ruleSet[1].rules[1].use[1]!/private/tmp/claude-501/-Users-npereira-Documents-papers-wasm-js-sandbox-paper-submission/e5973375-f4fa-41b2-9765-3ffbd689ca49/scratchpad/ngrepo/eval-case-mlp/app/node_modules/monaco-editor/esm/vs/base/browser/ui/codicons/codicon/codicon.css": {
+      "packages": {
+        "external:../node_modules/css-loader/dist/runtime/api.js": true,
+        "external:../node_modules/css-loader/dist/runtime/noSourceMaps.js": true
+      }
+    },
+    "external:../node_modules/css-loader/dist/cjs.js??ruleSet[1].rules[1].use[1]!/private/tmp/claude-501/-Users-npereira-Documents-papers-wasm-js-sandbox-paper-submission/e5973375-f4fa-41b2-9765-3ffbd689ca49/scratchpad/ngrepo/eval-case-mlp/app/node_modules/monaco-editor/esm/vs/base/browser/ui/contextview/contextview.css": {
+      "packages": {
+        "external:../node_modules/css-loader/dist/runtime/api.js": true,
+        "external:../node_modules/css-loader/dist/runtime/noSourceMaps.js": true
+      }
+    },
+    "external:../node_modules/css-loader/dist/cjs.js??ruleSet[1].rules[1].use[1]!/private/tmp/claude-501/-Users-npereira-Documents-papers-wasm-js-sandbox-paper-submission/e5973375-f4fa-41b2-9765-3ffbd689ca49/scratchpad/ngrepo/eval-case-mlp/app/node_modules/monaco-editor/esm/vs/base/browser/ui/countBadge/countBadge.css": {
+      "packages": {
+        "external:../node_modules/css-loader/dist/runtime/api.js": true,
+        "external:../node_modules/css-loader/dist/runtime/noSourceMaps.js": true
+      }
+    },
+    "external:../node_modules/css-loader/dist/cjs.js??ruleSet[1].rules[1].use[1]!/private/tmp/claude-501/-Users-npereira-Documents-papers-wasm-js-sandbox-paper-submission/e5973375-f4fa-41b2-9765-3ffbd689ca49/scratchpad/ngrepo/eval-case-mlp/app/node_modules/monaco-editor/esm/vs/base/browser/ui/dropdown/dropdown.css": {
+      "packages": {
+        "external:../node_modules/css-loader/dist/runtime/api.js": true,
+        "external:../node_modules/css-loader/dist/runtime/noSourceMaps.js": true
+      }
+    },
+    "external:../node_modules/css-loader/dist/cjs.js??ruleSet[1].rules[1].use[1]!/private/tmp/claude-501/-Users-npereira-Documents-papers-wasm-js-sandbox-paper-submission/e5973375-f4fa-41b2-9765-3ffbd689ca49/scratchpad/ngrepo/eval-case-mlp/app/node_modules/monaco-editor/esm/vs/base/browser/ui/findinput/findInput.css": {
+      "packages": {
+        "external:../node_modules/css-loader/dist/runtime/api.js": true,
+        "external:../node_modules/css-loader/dist/runtime/noSourceMaps.js": true
+      }
+    },
+    "external:../node_modules/css-loader/dist/cjs.js??ruleSet[1].rules[1].use[1]!/private/tmp/claude-501/-Users-npereira-Documents-papers-wasm-js-sandbox-paper-submission/e5973375-f4fa-41b2-9765-3ffbd689ca49/scratchpad/ngrepo/eval-case-mlp/app/node_modules/monaco-editor/esm/vs/base/browser/ui/hover/hoverWidget.css": {
+      "packages": {
+        "external:../node_modules/css-loader/dist/runtime/api.js": true,
+        "external:../node_modules/css-loader/dist/runtime/noSourceMaps.js": true
+      }
+    },
+    "external:../node_modules/css-loader/dist/cjs.js??ruleSet[1].rules[1].use[1]!/private/tmp/claude-501/-Users-npereira-Documents-papers-wasm-js-sandbox-paper-submission/e5973375-f4fa-41b2-9765-3ffbd689ca49/scratchpad/ngrepo/eval-case-mlp/app/node_modules/monaco-editor/esm/vs/base/browser/ui/iconLabel/iconlabel.css": {
+      "packages": {
+        "external:../node_modules/css-loader/dist/runtime/api.js": true,
+        "external:../node_modules/css-loader/dist/runtime/noSourceMaps.js": true
+      }
+    },
+    "external:../node_modules/css-loader/dist/cjs.js??ruleSet[1].rules[1].use[1]!/private/tmp/claude-501/-Users-npereira-Documents-papers-wasm-js-sandbox-paper-submission/e5973375-f4fa-41b2-9765-3ffbd689ca49/scratchpad/ngrepo/eval-case-mlp/app/node_modules/monaco-editor/esm/vs/base/browser/ui/inputbox/inputBox.css": {
+      "packages": {
+        "external:../node_modules/css-loader/dist/runtime/api.js": true,
+        "external:../node_modules/css-loader/dist/runtime/noSourceMaps.js": true
+      }
+    },
+    "external:../node_modules/css-loader/dist/cjs.js??ruleSet[1].rules[1].use[1]!/private/tmp/claude-501/-Users-npereira-Documents-papers-wasm-js-sandbox-paper-submission/e5973375-f4fa-41b2-9765-3ffbd689ca49/scratchpad/ngrepo/eval-case-mlp/app/node_modules/monaco-editor/esm/vs/base/browser/ui/keybindingLabel/keybindingLabel.css": {
+      "packages": {
+        "external:../node_modules/css-loader/dist/runtime/api.js": true,
+        "external:../node_modules/css-loader/dist/runtime/noSourceMaps.js": true
+      }
+    },
+    "external:../node_modules/css-loader/dist/cjs.js??ruleSet[1].rules[1].use[1]!/private/tmp/claude-501/-Users-npereira-Documents-papers-wasm-js-sandbox-paper-submission/e5973375-f4fa-41b2-9765-3ffbd689ca49/scratchpad/ngrepo/eval-case-mlp/app/node_modules/monaco-editor/esm/vs/base/browser/ui/list/list.css": {
+      "packages": {
+        "external:../node_modules/css-loader/dist/runtime/api.js": true,
+        "external:../node_modules/css-loader/dist/runtime/noSourceMaps.js": true
+      }
+    },
+    "external:../node_modules/css-loader/dist/cjs.js??ruleSet[1].rules[1].use[1]!/private/tmp/claude-501/-Users-npereira-Documents-papers-wasm-js-sandbox-paper-submission/e5973375-f4fa-41b2-9765-3ffbd689ca49/scratchpad/ngrepo/eval-case-mlp/app/node_modules/monaco-editor/esm/vs/base/browser/ui/mouseCursor/mouseCursor.css": {
+      "packages": {
+        "external:../node_modules/css-loader/dist/runtime/api.js": true,
+        "external:../node_modules/css-loader/dist/runtime/noSourceMaps.js": true
+      }
+    },
+    "external:../node_modules/css-loader/dist/cjs.js??ruleSet[1].rules[1].use[1]!/private/tmp/claude-501/-Users-npereira-Documents-papers-wasm-js-sandbox-paper-submission/e5973375-f4fa-41b2-9765-3ffbd689ca49/scratchpad/ngrepo/eval-case-mlp/app/node_modules/monaco-editor/esm/vs/base/browser/ui/progressbar/progressbar.css": {
+      "packages": {
+        "external:../node_modules/css-loader/dist/runtime/api.js": true,
+        "external:../node_modules/css-loader/dist/runtime/noSourceMaps.js": true
+      }
+    },
+    "external:../node_modules/css-loader/dist/cjs.js??ruleSet[1].rules[1].use[1]!/private/tmp/claude-501/-Users-npereira-Documents-papers-wasm-js-sandbox-paper-submission/e5973375-f4fa-41b2-9765-3ffbd689ca49/scratchpad/ngrepo/eval-case-mlp/app/node_modules/monaco-editor/esm/vs/base/browser/ui/sash/sash.css": {
+      "packages": {
+        "external:../node_modules/css-loader/dist/runtime/api.js": true,
+        "external:../node_modules/css-loader/dist/runtime/noSourceMaps.js": true
+      }
+    },
+    "external:../node_modules/css-loader/dist/cjs.js??ruleSet[1].rules[1].use[1]!/private/tmp/claude-501/-Users-npereira-Documents-papers-wasm-js-sandbox-paper-submission/e5973375-f4fa-41b2-9765-3ffbd689ca49/scratchpad/ngrepo/eval-case-mlp/app/node_modules/monaco-editor/esm/vs/base/browser/ui/scrollbar/media/scrollbars.css": {
+      "packages": {
+        "external:../node_modules/css-loader/dist/runtime/api.js": true,
+        "external:../node_modules/css-loader/dist/runtime/noSourceMaps.js": true
+      }
+    },
+    "external:../node_modules/css-loader/dist/cjs.js??ruleSet[1].rules[1].use[1]!/private/tmp/claude-501/-Users-npereira-Documents-papers-wasm-js-sandbox-paper-submission/e5973375-f4fa-41b2-9765-3ffbd689ca49/scratchpad/ngrepo/eval-case-mlp/app/node_modules/monaco-editor/esm/vs/base/browser/ui/selectBox/selectBox.css": {
+      "packages": {
+        "external:../node_modules/css-loader/dist/runtime/api.js": true,
+        "external:../node_modules/css-loader/dist/runtime/noSourceMaps.js": true
+      }
+    },
+    "external:../node_modules/css-loader/dist/cjs.js??ruleSet[1].rules[1].use[1]!/private/tmp/claude-501/-Users-npereira-Documents-papers-wasm-js-sandbox-paper-submission/e5973375-f4fa-41b2-9765-3ffbd689ca49/scratchpad/ngrepo/eval-case-mlp/app/node_modules/monaco-editor/esm/vs/base/browser/ui/selectBox/selectBoxCustom.css": {
+      "packages": {
+        "external:../node_modules/css-loader/dist/runtime/api.js": true,
+        "external:../node_modules/css-loader/dist/runtime/noSourceMaps.js": true
+      }
+    },
+    "external:../node_modules/css-loader/dist/cjs.js??ruleSet[1].rules[1].use[1]!/private/tmp/claude-501/-Users-npereira-Documents-papers-wasm-js-sandbox-paper-submission/e5973375-f4fa-41b2-9765-3ffbd689ca49/scratchpad/ngrepo/eval-case-mlp/app/node_modules/monaco-editor/esm/vs/base/browser/ui/splitview/splitview.css": {
+      "packages": {
+        "external:../node_modules/css-loader/dist/runtime/api.js": true,
+        "external:../node_modules/css-loader/dist/runtime/noSourceMaps.js": true
+      }
+    },
+    "external:../node_modules/css-loader/dist/cjs.js??ruleSet[1].rules[1].use[1]!/private/tmp/claude-501/-Users-npereira-Documents-papers-wasm-js-sandbox-paper-submission/e5973375-f4fa-41b2-9765-3ffbd689ca49/scratchpad/ngrepo/eval-case-mlp/app/node_modules/monaco-editor/esm/vs/base/browser/ui/table/table.css": {
+      "packages": {
+        "external:../node_modules/css-loader/dist/runtime/api.js": true,
+        "external:../node_modules/css-loader/dist/runtime/noSourceMaps.js": true
+      }
+    },
+    "external:../node_modules/css-loader/dist/cjs.js??ruleSet[1].rules[1].use[1]!/private/tmp/claude-501/-Users-npereira-Documents-papers-wasm-js-sandbox-paper-submission/e5973375-f4fa-41b2-9765-3ffbd689ca49/scratchpad/ngrepo/eval-case-mlp/app/node_modules/monaco-editor/esm/vs/base/browser/ui/toggle/toggle.css": {
+      "packages": {
+        "external:../node_modules/css-loader/dist/runtime/api.js": true,
+        "external:../node_modules/css-loader/dist/runtime/noSourceMaps.js": true
+      }
+    },
+    "external:../node_modules/css-loader/dist/cjs.js??ruleSet[1].rules[1].use[1]!/private/tmp/claude-501/-Users-npereira-Documents-papers-wasm-js-sandbox-paper-submission/e5973375-f4fa-41b2-9765-3ffbd689ca49/scratchpad/ngrepo/eval-case-mlp/app/node_modules/monaco-editor/esm/vs/base/browser/ui/toolbar/toolbar.css": {
+      "packages": {
+        "external:../node_modules/css-loader/dist/runtime/api.js": true,
+        "external:../node_modules/css-loader/dist/runtime/noSourceMaps.js": true
+      }
+    },
+    "external:../node_modules/css-loader/dist/cjs.js??ruleSet[1].rules[1].use[1]!/private/tmp/claude-501/-Users-npereira-Documents-papers-wasm-js-sandbox-paper-submission/e5973375-f4fa-41b2-9765-3ffbd689ca49/scratchpad/ngrepo/eval-case-mlp/app/node_modules/monaco-editor/esm/vs/base/browser/ui/tree/media/tree.css": {
+      "packages": {
+        "external:../node_modules/css-loader/dist/runtime/api.js": true,
+        "external:../node_modules/css-loader/dist/runtime/noSourceMaps.js": true
+      }
+    },
+    "external:../node_modules/css-loader/dist/cjs.js??ruleSet[1].rules[1].use[1]!/private/tmp/claude-501/-Users-npereira-Documents-papers-wasm-js-sandbox-paper-submission/e5973375-f4fa-41b2-9765-3ffbd689ca49/scratchpad/ngrepo/eval-case-mlp/app/node_modules/monaco-editor/esm/vs/editor/browser/controller/textAreaHandler.css": {
+      "packages": {
+        "external:../node_modules/css-loader/dist/runtime/api.js": true,
+        "external:../node_modules/css-loader/dist/runtime/noSourceMaps.js": true
+      }
+    },
+    "external:../node_modules/css-loader/dist/cjs.js??ruleSet[1].rules[1].use[1]!/private/tmp/claude-501/-Users-npereira-Documents-papers-wasm-js-sandbox-paper-submission/e5973375-f4fa-41b2-9765-3ffbd689ca49/scratchpad/ngrepo/eval-case-mlp/app/node_modules/monaco-editor/esm/vs/editor/browser/services/hoverService/hover.css": {
+      "packages": {
+        "external:../node_modules/css-loader/dist/runtime/api.js": true,
+        "external:../node_modules/css-loader/dist/runtime/noSourceMaps.js": true
+      }
+    },
+    "external:../node_modules/css-loader/dist/cjs.js??ruleSet[1].rules[1].use[1]!/private/tmp/claude-501/-Users-npereira-Documents-papers-wasm-js-sandbox-paper-submission/e5973375-f4fa-41b2-9765-3ffbd689ca49/scratchpad/ngrepo/eval-case-mlp/app/node_modules/monaco-editor/esm/vs/editor/browser/viewParts/blockDecorations/blockDecorations.css": {
+      "packages": {
+        "external:../node_modules/css-loader/dist/runtime/api.js": true,
+        "external:../node_modules/css-loader/dist/runtime/noSourceMaps.js": true
+      }
+    },
+    "external:../node_modules/css-loader/dist/cjs.js??ruleSet[1].rules[1].use[1]!/private/tmp/claude-501/-Users-npereira-Documents-papers-wasm-js-sandbox-paper-submission/e5973375-f4fa-41b2-9765-3ffbd689ca49/scratchpad/ngrepo/eval-case-mlp/app/node_modules/monaco-editor/esm/vs/editor/browser/viewParts/currentLineHighlight/currentLineHighlight.css": {
+      "packages": {
+        "external:../node_modules/css-loader/dist/runtime/api.js": true,
+        "external:../node_modules/css-loader/dist/runtime/noSourceMaps.js": true
+      }
+    },
+    "external:../node_modules/css-loader/dist/cjs.js??ruleSet[1].rules[1].use[1]!/private/tmp/claude-501/-Users-npereira-Documents-papers-wasm-js-sandbox-paper-submission/e5973375-f4fa-41b2-9765-3ffbd689ca49/scratchpad/ngrepo/eval-case-mlp/app/node_modules/monaco-editor/esm/vs/editor/browser/viewParts/decorations/decorations.css": {
+      "packages": {
+        "external:../node_modules/css-loader/dist/runtime/api.js": true,
+        "external:../node_modules/css-loader/dist/runtime/noSourceMaps.js": true
+      }
+    },
+    "external:../node_modules/css-loader/dist/cjs.js??ruleSet[1].rules[1].use[1]!/private/tmp/claude-501/-Users-npereira-Documents-papers-wasm-js-sandbox-paper-submission/e5973375-f4fa-41b2-9765-3ffbd689ca49/scratchpad/ngrepo/eval-case-mlp/app/node_modules/monaco-editor/esm/vs/editor/browser/viewParts/glyphMargin/glyphMargin.css": {
+      "packages": {
+        "external:../node_modules/css-loader/dist/runtime/api.js": true,
+        "external:../node_modules/css-loader/dist/runtime/noSourceMaps.js": true
+      }
+    },
+    "external:../node_modules/css-loader/dist/cjs.js??ruleSet[1].rules[1].use[1]!/private/tmp/claude-501/-Users-npereira-Documents-papers-wasm-js-sandbox-paper-submission/e5973375-f4fa-41b2-9765-3ffbd689ca49/scratchpad/ngrepo/eval-case-mlp/app/node_modules/monaco-editor/esm/vs/editor/browser/viewParts/indentGuides/indentGuides.css": {
+      "packages": {
+        "external:../node_modules/css-loader/dist/runtime/api.js": true,
+        "external:../node_modules/css-loader/dist/runtime/noSourceMaps.js": true
+      }
+    },
+    "external:../node_modules/css-loader/dist/cjs.js??ruleSet[1].rules[1].use[1]!/private/tmp/claude-501/-Users-npereira-Documents-papers-wasm-js-sandbox-paper-submission/e5973375-f4fa-41b2-9765-3ffbd689ca49/scratchpad/ngrepo/eval-case-mlp/app/node_modules/monaco-editor/esm/vs/editor/browser/viewParts/lineNumbers/lineNumbers.css": {
+      "packages": {
+        "external:../node_modules/css-loader/dist/runtime/api.js": true,
+        "external:../node_modules/css-loader/dist/runtime/noSourceMaps.js": true
+      }
+    },
+    "external:../node_modules/css-loader/dist/cjs.js??ruleSet[1].rules[1].use[1]!/private/tmp/claude-501/-Users-npereira-Documents-papers-wasm-js-sandbox-paper-submission/e5973375-f4fa-41b2-9765-3ffbd689ca49/scratchpad/ngrepo/eval-case-mlp/app/node_modules/monaco-editor/esm/vs/editor/browser/viewParts/lines/viewLines.css": {
+      "packages": {
+        "external:../node_modules/css-loader/dist/runtime/api.js": true,
+        "external:../node_modules/css-loader/dist/runtime/noSourceMaps.js": true
+      }
+    },
+    "external:../node_modules/css-loader/dist/cjs.js??ruleSet[1].rules[1].use[1]!/private/tmp/claude-501/-Users-npereira-Documents-papers-wasm-js-sandbox-paper-submission/e5973375-f4fa-41b2-9765-3ffbd689ca49/scratchpad/ngrepo/eval-case-mlp/app/node_modules/monaco-editor/esm/vs/editor/browser/viewParts/linesDecorations/linesDecorations.css": {
+      "packages": {
+        "external:../node_modules/css-loader/dist/runtime/api.js": true,
+        "external:../node_modules/css-loader/dist/runtime/noSourceMaps.js": true
+      }
+    },
+    "external:../node_modules/css-loader/dist/cjs.js??ruleSet[1].rules[1].use[1]!/private/tmp/claude-501/-Users-npereira-Documents-papers-wasm-js-sandbox-paper-submission/e5973375-f4fa-41b2-9765-3ffbd689ca49/scratchpad/ngrepo/eval-case-mlp/app/node_modules/monaco-editor/esm/vs/editor/browser/viewParts/margin/margin.css": {
+      "packages": {
+        "external:../node_modules/css-loader/dist/runtime/api.js": true,
+        "external:../node_modules/css-loader/dist/runtime/noSourceMaps.js": true
+      }
+    },
+    "external:../node_modules/css-loader/dist/cjs.js??ruleSet[1].rules[1].use[1]!/private/tmp/claude-501/-Users-npereira-Documents-papers-wasm-js-sandbox-paper-submission/e5973375-f4fa-41b2-9765-3ffbd689ca49/scratchpad/ngrepo/eval-case-mlp/app/node_modules/monaco-editor/esm/vs/editor/browser/viewParts/marginDecorations/marginDecorations.css": {
+      "packages": {
+        "external:../node_modules/css-loader/dist/runtime/api.js": true,
+        "external:../node_modules/css-loader/dist/runtime/noSourceMaps.js": true
+      }
+    },
+    "external:../node_modules/css-loader/dist/cjs.js??ruleSet[1].rules[1].use[1]!/private/tmp/claude-501/-Users-npereira-Documents-papers-wasm-js-sandbox-paper-submission/e5973375-f4fa-41b2-9765-3ffbd689ca49/scratchpad/ngrepo/eval-case-mlp/app/node_modules/monaco-editor/esm/vs/editor/browser/viewParts/minimap/minimap.css": {
+      "packages": {
+        "external:../node_modules/css-loader/dist/runtime/api.js": true,
+        "external:../node_modules/css-loader/dist/runtime/noSourceMaps.js": true
+      }
+    },
+    "external:../node_modules/css-loader/dist/cjs.js??ruleSet[1].rules[1].use[1]!/private/tmp/claude-501/-Users-npereira-Documents-papers-wasm-js-sandbox-paper-submission/e5973375-f4fa-41b2-9765-3ffbd689ca49/scratchpad/ngrepo/eval-case-mlp/app/node_modules/monaco-editor/esm/vs/editor/browser/viewParts/overlayWidgets/overlayWidgets.css": {
+      "packages": {
+        "external:../node_modules/css-loader/dist/runtime/api.js": true,
+        "external:../node_modules/css-loader/dist/runtime/noSourceMaps.js": true
+      }
+    },
+    "external:../node_modules/css-loader/dist/cjs.js??ruleSet[1].rules[1].use[1]!/private/tmp/claude-501/-Users-npereira-Documents-papers-wasm-js-sandbox-paper-submission/e5973375-f4fa-41b2-9765-3ffbd689ca49/scratchpad/ngrepo/eval-case-mlp/app/node_modules/monaco-editor/esm/vs/editor/browser/viewParts/rulers/rulers.css": {
+      "packages": {
+        "external:../node_modules/css-loader/dist/runtime/api.js": true,
+        "external:../node_modules/css-loader/dist/runtime/noSourceMaps.js": true
+      }
+    },
+    "external:../node_modules/css-loader/dist/cjs.js??ruleSet[1].rules[1].use[1]!/private/tmp/claude-501/-Users-npereira-Documents-papers-wasm-js-sandbox-paper-submission/e5973375-f4fa-41b2-9765-3ffbd689ca49/scratchpad/ngrepo/eval-case-mlp/app/node_modules/monaco-editor/esm/vs/editor/browser/viewParts/scrollDecoration/scrollDecoration.css": {
+      "packages": {
+        "external:../node_modules/css-loader/dist/runtime/api.js": true,
+        "external:../node_modules/css-loader/dist/runtime/noSourceMaps.js": true
+      }
+    },
+    "external:../node_modules/css-loader/dist/cjs.js??ruleSet[1].rules[1].use[1]!/private/tmp/claude-501/-Users-npereira-Documents-papers-wasm-js-sandbox-paper-submission/e5973375-f4fa-41b2-9765-3ffbd689ca49/scratchpad/ngrepo/eval-case-mlp/app/node_modules/monaco-editor/esm/vs/editor/browser/viewParts/selections/selections.css": {
+      "packages": {
+        "external:../node_modules/css-loader/dist/runtime/api.js": true,
+        "external:../node_modules/css-loader/dist/runtime/noSourceMaps.js": true
+      }
+    },
+    "external:../node_modules/css-loader/dist/cjs.js??ruleSet[1].rules[1].use[1]!/private/tmp/claude-501/-Users-npereira-Documents-papers-wasm-js-sandbox-paper-submission/e5973375-f4fa-41b2-9765-3ffbd689ca49/scratchpad/ngrepo/eval-case-mlp/app/node_modules/monaco-editor/esm/vs/editor/browser/viewParts/viewCursors/viewCursors.css": {
+      "packages": {
+        "external:../node_modules/css-loader/dist/runtime/api.js": true,
+        "external:../node_modules/css-loader/dist/runtime/noSourceMaps.js": true
+      }
+    },
+    "external:../node_modules/css-loader/dist/cjs.js??ruleSet[1].rules[1].use[1]!/private/tmp/claude-501/-Users-npereira-Documents-papers-wasm-js-sandbox-paper-submission/e5973375-f4fa-41b2-9765-3ffbd689ca49/scratchpad/ngrepo/eval-case-mlp/app/node_modules/monaco-editor/esm/vs/editor/browser/viewParts/whitespace/whitespace.css": {
+      "packages": {
+        "external:../node_modules/css-loader/dist/runtime/api.js": true,
+        "external:../node_modules/css-loader/dist/runtime/noSourceMaps.js": true
+      }
+    },
+    "external:../node_modules/css-loader/dist/cjs.js??ruleSet[1].rules[1].use[1]!/private/tmp/claude-501/-Users-npereira-Documents-papers-wasm-js-sandbox-paper-submission/e5973375-f4fa-41b2-9765-3ffbd689ca49/scratchpad/ngrepo/eval-case-mlp/app/node_modules/monaco-editor/esm/vs/editor/browser/widget/codeEditor/editor.css": {
+      "packages": {
+        "external:../node_modules/css-loader/dist/runtime/api.js": true,
+        "external:../node_modules/css-loader/dist/runtime/noSourceMaps.js": true
+      }
+    },
+    "external:../node_modules/css-loader/dist/cjs.js??ruleSet[1].rules[1].use[1]!/private/tmp/claude-501/-Users-npereira-Documents-papers-wasm-js-sandbox-paper-submission/e5973375-f4fa-41b2-9765-3ffbd689ca49/scratchpad/ngrepo/eval-case-mlp/app/node_modules/monaco-editor/esm/vs/editor/browser/widget/diffEditor/components/accessibleDiffViewer.css": {
+      "packages": {
+        "external:../node_modules/css-loader/dist/runtime/api.js": true,
+        "external:../node_modules/css-loader/dist/runtime/noSourceMaps.js": true
+      }
+    },
+    "external:../node_modules/css-loader/dist/cjs.js??ruleSet[1].rules[1].use[1]!/private/tmp/claude-501/-Users-npereira-Documents-papers-wasm-js-sandbox-paper-submission/e5973375-f4fa-41b2-9765-3ffbd689ca49/scratchpad/ngrepo/eval-case-mlp/app/node_modules/monaco-editor/esm/vs/editor/browser/widget/diffEditor/style.css": {
+      "packages": {
+        "external:../node_modules/css-loader/dist/runtime/api.js": true,
+        "external:../node_modules/css-loader/dist/runtime/noSourceMaps.js": true
+      }
+    },
+    "external:../node_modules/css-loader/dist/cjs.js??ruleSet[1].rules[1].use[1]!/private/tmp/claude-501/-Users-npereira-Documents-papers-wasm-js-sandbox-paper-submission/e5973375-f4fa-41b2-9765-3ffbd689ca49/scratchpad/ngrepo/eval-case-mlp/app/node_modules/monaco-editor/esm/vs/editor/browser/widget/markdownRenderer/browser/renderedMarkdown.css": {
+      "packages": {
+        "external:../node_modules/css-loader/dist/runtime/api.js": true,
+        "external:../node_modules/css-loader/dist/runtime/noSourceMaps.js": true
+      }
+    },
+    "external:../node_modules/css-loader/dist/cjs.js??ruleSet[1].rules[1].use[1]!/private/tmp/claude-501/-Users-npereira-Documents-papers-wasm-js-sandbox-paper-submission/e5973375-f4fa-41b2-9765-3ffbd689ca49/scratchpad/ngrepo/eval-case-mlp/app/node_modules/monaco-editor/esm/vs/editor/browser/widget/multiDiffEditor/style.css": {
+      "packages": {
+        "external:../node_modules/css-loader/dist/runtime/api.js": true,
+        "external:../node_modules/css-loader/dist/runtime/noSourceMaps.js": true
+      }
+    },
+    "external:../node_modules/css-loader/dist/cjs.js??ruleSet[1].rules[1].use[1]!/private/tmp/claude-501/-Users-npereira-Documents-papers-wasm-js-sandbox-paper-submission/e5973375-f4fa-41b2-9765-3ffbd689ca49/scratchpad/ngrepo/eval-case-mlp/app/node_modules/monaco-editor/esm/vs/editor/contrib/anchorSelect/browser/anchorSelect.css": {
+      "packages": {
+        "external:../node_modules/css-loader/dist/runtime/api.js": true,
+        "external:../node_modules/css-loader/dist/runtime/noSourceMaps.js": true
+      }
+    },
+    "external:../node_modules/css-loader/dist/cjs.js??ruleSet[1].rules[1].use[1]!/private/tmp/claude-501/-Users-npereira-Documents-papers-wasm-js-sandbox-paper-submission/e5973375-f4fa-41b2-9765-3ffbd689ca49/scratchpad/ngrepo/eval-case-mlp/app/node_modules/monaco-editor/esm/vs/editor/contrib/bracketMatching/browser/bracketMatching.css": {
+      "packages": {
+        "external:../node_modules/css-loader/dist/runtime/api.js": true,
+        "external:../node_modules/css-loader/dist/runtime/noSourceMaps.js": true
+      }
+    },
+    "external:../node_modules/css-loader/dist/cjs.js??ruleSet[1].rules[1].use[1]!/private/tmp/claude-501/-Users-npereira-Documents-papers-wasm-js-sandbox-paper-submission/e5973375-f4fa-41b2-9765-3ffbd689ca49/scratchpad/ngrepo/eval-case-mlp/app/node_modules/monaco-editor/esm/vs/editor/contrib/codeAction/browser/lightBulbWidget.css": {
+      "packages": {
+        "external:../node_modules/css-loader/dist/runtime/api.js": true,
+        "external:../node_modules/css-loader/dist/runtime/noSourceMaps.js": true
+      }
+    },
+    "external:../node_modules/css-loader/dist/cjs.js??ruleSet[1].rules[1].use[1]!/private/tmp/claude-501/-Users-npereira-Documents-papers-wasm-js-sandbox-paper-submission/e5973375-f4fa-41b2-9765-3ffbd689ca49/scratchpad/ngrepo/eval-case-mlp/app/node_modules/monaco-editor/esm/vs/editor/contrib/codelens/browser/codelensWidget.css": {
+      "packages": {
+        "external:../node_modules/css-loader/dist/runtime/api.js": true,
+        "external:../node_modules/css-loader/dist/runtime/noSourceMaps.js": true
+      }
+    },
+    "external:../node_modules/css-loader/dist/cjs.js??ruleSet[1].rules[1].use[1]!/private/tmp/claude-501/-Users-npereira-Documents-papers-wasm-js-sandbox-paper-submission/e5973375-f4fa-41b2-9765-3ffbd689ca49/scratchpad/ngrepo/eval-case-mlp/app/node_modules/monaco-editor/esm/vs/editor/contrib/colorPicker/browser/colorPicker.css": {
+      "packages": {
+        "external:../node_modules/css-loader/dist/runtime/api.js": true,
+        "external:../node_modules/css-loader/dist/runtime/noSourceMaps.js": true
+      }
+    },
+    "external:../node_modules/css-loader/dist/cjs.js??ruleSet[1].rules[1].use[1]!/private/tmp/claude-501/-Users-npereira-Documents-papers-wasm-js-sandbox-paper-submission/e5973375-f4fa-41b2-9765-3ffbd689ca49/scratchpad/ngrepo/eval-case-mlp/app/node_modules/monaco-editor/esm/vs/editor/contrib/dnd/browser/dnd.css": {
+      "packages": {
+        "external:../node_modules/css-loader/dist/runtime/api.js": true,
+        "external:../node_modules/css-loader/dist/runtime/noSourceMaps.js": true
+      }
+    },
+    "external:../node_modules/css-loader/dist/cjs.js??ruleSet[1].rules[1].use[1]!/private/tmp/claude-501/-Users-npereira-Documents-papers-wasm-js-sandbox-paper-submission/e5973375-f4fa-41b2-9765-3ffbd689ca49/scratchpad/ngrepo/eval-case-mlp/app/node_modules/monaco-editor/esm/vs/editor/contrib/dropOrPasteInto/browser/postEditWidget.css": {
+      "packages": {
+        "external:../node_modules/css-loader/dist/runtime/api.js": true,
+        "external:../node_modules/css-loader/dist/runtime/noSourceMaps.js": true
+      }
+    },
+    "external:../node_modules/css-loader/dist/cjs.js??ruleSet[1].rules[1].use[1]!/private/tmp/claude-501/-Users-npereira-Documents-papers-wasm-js-sandbox-paper-submission/e5973375-f4fa-41b2-9765-3ffbd689ca49/scratchpad/ngrepo/eval-case-mlp/app/node_modules/monaco-editor/esm/vs/editor/contrib/find/browser/findOptionsWidget.css": {
+      "packages": {
+        "external:../node_modules/css-loader/dist/runtime/api.js": true,
+        "external:../node_modules/css-loader/dist/runtime/noSourceMaps.js": true
+      }
+    },
+    "external:../node_modules/css-loader/dist/cjs.js??ruleSet[1].rules[1].use[1]!/private/tmp/claude-501/-Users-npereira-Documents-papers-wasm-js-sandbox-paper-submission/e5973375-f4fa-41b2-9765-3ffbd689ca49/scratchpad/ngrepo/eval-case-mlp/app/node_modules/monaco-editor/esm/vs/editor/contrib/find/browser/findWidget.css": {
+      "packages": {
+        "external:../node_modules/css-loader/dist/runtime/api.js": true,
+        "external:../node_modules/css-loader/dist/runtime/noSourceMaps.js": true
+      }
+    },
+    "external:../node_modules/css-loader/dist/cjs.js??ruleSet[1].rules[1].use[1]!/private/tmp/claude-501/-Users-npereira-Documents-papers-wasm-js-sandbox-paper-submission/e5973375-f4fa-41b2-9765-3ffbd689ca49/scratchpad/ngrepo/eval-case-mlp/app/node_modules/monaco-editor/esm/vs/editor/contrib/folding/browser/folding.css": {
+      "packages": {
+        "external:../node_modules/css-loader/dist/runtime/api.js": true,
+        "external:../node_modules/css-loader/dist/runtime/noSourceMaps.js": true
+      }
+    },
+    "external:../node_modules/css-loader/dist/cjs.js??ruleSet[1].rules[1].use[1]!/private/tmp/claude-501/-Users-npereira-Documents-papers-wasm-js-sandbox-paper-submission/e5973375-f4fa-41b2-9765-3ffbd689ca49/scratchpad/ngrepo/eval-case-mlp/app/node_modules/monaco-editor/esm/vs/editor/contrib/gotoError/browser/media/gotoErrorWidget.css": {
+      "packages": {
+        "external:../node_modules/css-loader/dist/runtime/api.js": true,
+        "external:../node_modules/css-loader/dist/runtime/noSourceMaps.js": true
+      }
+    },
+    "external:../node_modules/css-loader/dist/cjs.js??ruleSet[1].rules[1].use[1]!/private/tmp/claude-501/-Users-npereira-Documents-papers-wasm-js-sandbox-paper-submission/e5973375-f4fa-41b2-9765-3ffbd689ca49/scratchpad/ngrepo/eval-case-mlp/app/node_modules/monaco-editor/esm/vs/editor/contrib/gotoSymbol/browser/link/goToDefinitionAtPosition.css": {
+      "packages": {
+        "external:../node_modules/css-loader/dist/runtime/api.js": true,
+        "external:../node_modules/css-loader/dist/runtime/noSourceMaps.js": true
+      }
+    },
+    "external:../node_modules/css-loader/dist/cjs.js??ruleSet[1].rules[1].use[1]!/private/tmp/claude-501/-Users-npereira-Documents-papers-wasm-js-sandbox-paper-submission/e5973375-f4fa-41b2-9765-3ffbd689ca49/scratchpad/ngrepo/eval-case-mlp/app/node_modules/monaco-editor/esm/vs/editor/contrib/gotoSymbol/browser/peek/referencesWidget.css": {
+      "packages": {
+        "external:../node_modules/css-loader/dist/runtime/api.js": true,
+        "external:../node_modules/css-loader/dist/runtime/noSourceMaps.js": true
+      }
+    },
+    "external:../node_modules/css-loader/dist/cjs.js??ruleSet[1].rules[1].use[1]!/private/tmp/claude-501/-Users-npereira-Documents-papers-wasm-js-sandbox-paper-submission/e5973375-f4fa-41b2-9765-3ffbd689ca49/scratchpad/ngrepo/eval-case-mlp/app/node_modules/monaco-editor/esm/vs/editor/contrib/hover/browser/hover.css": {
+      "packages": {
+        "external:../node_modules/css-loader/dist/runtime/api.js": true,
+        "external:../node_modules/css-loader/dist/runtime/noSourceMaps.js": true
+      }
+    },
+    "external:../node_modules/css-loader/dist/cjs.js??ruleSet[1].rules[1].use[1]!/private/tmp/claude-501/-Users-npereira-Documents-papers-wasm-js-sandbox-paper-submission/e5973375-f4fa-41b2-9765-3ffbd689ca49/scratchpad/ngrepo/eval-case-mlp/app/node_modules/monaco-editor/esm/vs/editor/contrib/inPlaceReplace/browser/inPlaceReplace.css": {
+      "packages": {
+        "external:../node_modules/css-loader/dist/runtime/api.js": true,
+        "external:../node_modules/css-loader/dist/runtime/noSourceMaps.js": true
+      }
+    },
+    "external:../node_modules/css-loader/dist/cjs.js??ruleSet[1].rules[1].use[1]!/private/tmp/claude-501/-Users-npereira-Documents-papers-wasm-js-sandbox-paper-submission/e5973375-f4fa-41b2-9765-3ffbd689ca49/scratchpad/ngrepo/eval-case-mlp/app/node_modules/monaco-editor/esm/vs/editor/contrib/inlineCompletions/browser/hintsWidget/inlineCompletionsHintsWidget.css": {
+      "packages": {
+        "external:../node_modules/css-loader/dist/runtime/api.js": true,
+        "external:../node_modules/css-loader/dist/runtime/noSourceMaps.js": true
+      }
+    },
+    "external:../node_modules/css-loader/dist/cjs.js??ruleSet[1].rules[1].use[1]!/private/tmp/claude-501/-Users-npereira-Documents-papers-wasm-js-sandbox-paper-submission/e5973375-f4fa-41b2-9765-3ffbd689ca49/scratchpad/ngrepo/eval-case-mlp/app/node_modules/monaco-editor/esm/vs/editor/contrib/inlineCompletions/browser/view/ghostTextView.css": {
+      "packages": {
+        "external:../node_modules/css-loader/dist/runtime/api.js": true,
+        "external:../node_modules/css-loader/dist/runtime/noSourceMaps.js": true
+      }
+    },
+    "external:../node_modules/css-loader/dist/cjs.js??ruleSet[1].rules[1].use[1]!/private/tmp/claude-501/-Users-npereira-Documents-papers-wasm-js-sandbox-paper-submission/e5973375-f4fa-41b2-9765-3ffbd689ca49/scratchpad/ngrepo/eval-case-mlp/app/node_modules/monaco-editor/esm/vs/editor/contrib/inlineEdit/browser/inlineEdit.css": {
+      "packages": {
+        "external:../node_modules/css-loader/dist/runtime/api.js": true,
+        "external:../node_modules/css-loader/dist/runtime/noSourceMaps.js": true
+      }
+    },
+    "external:../node_modules/css-loader/dist/cjs.js??ruleSet[1].rules[1].use[1]!/private/tmp/claude-501/-Users-npereira-Documents-papers-wasm-js-sandbox-paper-submission/e5973375-f4fa-41b2-9765-3ffbd689ca49/scratchpad/ngrepo/eval-case-mlp/app/node_modules/monaco-editor/esm/vs/editor/contrib/inlineEdit/browser/inlineEditHintsWidget.css": {
+      "packages": {
+        "external:../node_modules/css-loader/dist/runtime/api.js": true,
+        "external:../node_modules/css-loader/dist/runtime/noSourceMaps.js": true
+      }
+    },
+    "external:../node_modules/css-loader/dist/cjs.js??ruleSet[1].rules[1].use[1]!/private/tmp/claude-501/-Users-npereira-Documents-papers-wasm-js-sandbox-paper-submission/e5973375-f4fa-41b2-9765-3ffbd689ca49/scratchpad/ngrepo/eval-case-mlp/app/node_modules/monaco-editor/esm/vs/editor/contrib/inlineEdit/browser/inlineEditSideBySideWidget.css": {
+      "packages": {
+        "external:../node_modules/css-loader/dist/runtime/api.js": true,
+        "external:../node_modules/css-loader/dist/runtime/noSourceMaps.js": true
+      }
+    },
+    "external:../node_modules/css-loader/dist/cjs.js??ruleSet[1].rules[1].use[1]!/private/tmp/claude-501/-Users-npereira-Documents-papers-wasm-js-sandbox-paper-submission/e5973375-f4fa-41b2-9765-3ffbd689ca49/scratchpad/ngrepo/eval-case-mlp/app/node_modules/monaco-editor/esm/vs/editor/contrib/inlineEdits/browser/inlineEditsWidget.css": {
+      "packages": {
+        "external:../node_modules/css-loader/dist/runtime/api.js": true,
+        "external:../node_modules/css-loader/dist/runtime/noSourceMaps.js": true
+      }
+    },
+    "external:../node_modules/css-loader/dist/cjs.js??ruleSet[1].rules[1].use[1]!/private/tmp/claude-501/-Users-npereira-Documents-papers-wasm-js-sandbox-paper-submission/e5973375-f4fa-41b2-9765-3ffbd689ca49/scratchpad/ngrepo/eval-case-mlp/app/node_modules/monaco-editor/esm/vs/editor/contrib/inlineProgress/browser/inlineProgressWidget.css": {
+      "packages": {
+        "external:../node_modules/css-loader/dist/runtime/api.js": true,
+        "external:../node_modules/css-loader/dist/runtime/noSourceMaps.js": true
+      }
+    },
+    "external:../node_modules/css-loader/dist/cjs.js??ruleSet[1].rules[1].use[1]!/private/tmp/claude-501/-Users-npereira-Documents-papers-wasm-js-sandbox-paper-submission/e5973375-f4fa-41b2-9765-3ffbd689ca49/scratchpad/ngrepo/eval-case-mlp/app/node_modules/monaco-editor/esm/vs/editor/contrib/linkedEditing/browser/linkedEditing.css": {
+      "packages": {
+        "external:../node_modules/css-loader/dist/runtime/api.js": true,
+        "external:../node_modules/css-loader/dist/runtime/noSourceMaps.js": true
+      }
+    },
+    "external:../node_modules/css-loader/dist/cjs.js??ruleSet[1].rules[1].use[1]!/private/tmp/claude-501/-Users-npereira-Documents-papers-wasm-js-sandbox-paper-submission/e5973375-f4fa-41b2-9765-3ffbd689ca49/scratchpad/ngrepo/eval-case-mlp/app/node_modules/monaco-editor/esm/vs/editor/contrib/links/browser/links.css": {
+      "packages": {
+        "external:../node_modules/css-loader/dist/runtime/api.js": true,
+        "external:../node_modules/css-loader/dist/runtime/noSourceMaps.js": true
+      }
+    },
+    "external:../node_modules/css-loader/dist/cjs.js??ruleSet[1].rules[1].use[1]!/private/tmp/claude-501/-Users-npereira-Documents-papers-wasm-js-sandbox-paper-submission/e5973375-f4fa-41b2-9765-3ffbd689ca49/scratchpad/ngrepo/eval-case-mlp/app/node_modules/monaco-editor/esm/vs/editor/contrib/message/browser/messageController.css": {
+      "packages": {
+        "external:../node_modules/css-loader/dist/runtime/api.js": true,
+        "external:../node_modules/css-loader/dist/runtime/noSourceMaps.js": true
+      }
+    },
+    "external:../node_modules/css-loader/dist/cjs.js??ruleSet[1].rules[1].use[1]!/private/tmp/claude-501/-Users-npereira-Documents-papers-wasm-js-sandbox-paper-submission/e5973375-f4fa-41b2-9765-3ffbd689ca49/scratchpad/ngrepo/eval-case-mlp/app/node_modules/monaco-editor/esm/vs/editor/contrib/parameterHints/browser/parameterHints.css": {
+      "packages": {
+        "external:../node_modules/css-loader/dist/runtime/api.js": true,
+        "external:../node_modules/css-loader/dist/runtime/noSourceMaps.js": true
+      }
+    },
+    "external:../node_modules/css-loader/dist/cjs.js??ruleSet[1].rules[1].use[1]!/private/tmp/claude-501/-Users-npereira-Documents-papers-wasm-js-sandbox-paper-submission/e5973375-f4fa-41b2-9765-3ffbd689ca49/scratchpad/ngrepo/eval-case-mlp/app/node_modules/monaco-editor/esm/vs/editor/contrib/peekView/browser/media/peekViewWidget.css": {
+      "packages": {
+        "external:../node_modules/css-loader/dist/runtime/api.js": true,
+        "external:../node_modules/css-loader/dist/runtime/noSourceMaps.js": true
+      }
+    },
+    "external:../node_modules/css-loader/dist/cjs.js??ruleSet[1].rules[1].use[1]!/private/tmp/claude-501/-Users-npereira-Documents-papers-wasm-js-sandbox-paper-submission/e5973375-f4fa-41b2-9765-3ffbd689ca49/scratchpad/ngrepo/eval-case-mlp/app/node_modules/monaco-editor/esm/vs/editor/contrib/placeholderText/browser/placeholderText.css": {
+      "packages": {
+        "external:../node_modules/css-loader/dist/runtime/api.js": true,
+        "external:../node_modules/css-loader/dist/runtime/noSourceMaps.js": true
+      }
+    },
+    "external:../node_modules/css-loader/dist/cjs.js??ruleSet[1].rules[1].use[1]!/private/tmp/claude-501/-Users-npereira-Documents-papers-wasm-js-sandbox-paper-submission/e5973375-f4fa-41b2-9765-3ffbd689ca49/scratchpad/ngrepo/eval-case-mlp/app/node_modules/monaco-editor/esm/vs/editor/contrib/rename/browser/renameWidget.css": {
+      "packages": {
+        "external:../node_modules/css-loader/dist/runtime/api.js": true,
+        "external:../node_modules/css-loader/dist/runtime/noSourceMaps.js": true
+      }
+    },
+    "external:../node_modules/css-loader/dist/cjs.js??ruleSet[1].rules[1].use[1]!/private/tmp/claude-501/-Users-npereira-Documents-papers-wasm-js-sandbox-paper-submission/e5973375-f4fa-41b2-9765-3ffbd689ca49/scratchpad/ngrepo/eval-case-mlp/app/node_modules/monaco-editor/esm/vs/editor/contrib/snippet/browser/snippetSession.css": {
+      "packages": {
+        "external:../node_modules/css-loader/dist/runtime/api.js": true,
+        "external:../node_modules/css-loader/dist/runtime/noSourceMaps.js": true
+      }
+    },
+    "external:../node_modules/css-loader/dist/cjs.js??ruleSet[1].rules[1].use[1]!/private/tmp/claude-501/-Users-npereira-Documents-papers-wasm-js-sandbox-paper-submission/e5973375-f4fa-41b2-9765-3ffbd689ca49/scratchpad/ngrepo/eval-case-mlp/app/node_modules/monaco-editor/esm/vs/editor/contrib/stickyScroll/browser/stickyScroll.css": {
+      "packages": {
+        "external:../node_modules/css-loader/dist/runtime/api.js": true,
+        "external:../node_modules/css-loader/dist/runtime/noSourceMaps.js": true
+      }
+    },
+    "external:../node_modules/css-loader/dist/cjs.js??ruleSet[1].rules[1].use[1]!/private/tmp/claude-501/-Users-npereira-Documents-papers-wasm-js-sandbox-paper-submission/e5973375-f4fa-41b2-9765-3ffbd689ca49/scratchpad/ngrepo/eval-case-mlp/app/node_modules/monaco-editor/esm/vs/editor/contrib/suggest/browser/media/suggest.css": {
+      "packages": {
+        "external:../node_modules/css-loader/dist/runtime/api.js": true,
+        "external:../node_modules/css-loader/dist/runtime/noSourceMaps.js": true
+      }
+    },
+    "external:../node_modules/css-loader/dist/cjs.js??ruleSet[1].rules[1].use[1]!/private/tmp/claude-501/-Users-npereira-Documents-papers-wasm-js-sandbox-paper-submission/e5973375-f4fa-41b2-9765-3ffbd689ca49/scratchpad/ngrepo/eval-case-mlp/app/node_modules/monaco-editor/esm/vs/editor/contrib/symbolIcons/browser/symbolIcons.css": {
+      "packages": {
+        "external:../node_modules/css-loader/dist/runtime/api.js": true,
+        "external:../node_modules/css-loader/dist/runtime/noSourceMaps.js": true
+      }
+    },
+    "external:../node_modules/css-loader/dist/cjs.js??ruleSet[1].rules[1].use[1]!/private/tmp/claude-501/-Users-npereira-Documents-papers-wasm-js-sandbox-paper-submission/e5973375-f4fa-41b2-9765-3ffbd689ca49/scratchpad/ngrepo/eval-case-mlp/app/node_modules/monaco-editor/esm/vs/editor/contrib/unicodeHighlighter/browser/bannerController.css": {
+      "packages": {
+        "external:../node_modules/css-loader/dist/runtime/api.js": true,
+        "external:../node_modules/css-loader/dist/runtime/noSourceMaps.js": true
+      }
+    },
+    "external:../node_modules/css-loader/dist/cjs.js??ruleSet[1].rules[1].use[1]!/private/tmp/claude-501/-Users-npereira-Documents-papers-wasm-js-sandbox-paper-submission/e5973375-f4fa-41b2-9765-3ffbd689ca49/scratchpad/ngrepo/eval-case-mlp/app/node_modules/monaco-editor/esm/vs/editor/contrib/unicodeHighlighter/browser/unicodeHighlighter.css": {
+      "packages": {
+        "external:../node_modules/css-loader/dist/runtime/api.js": true,
+        "external:../node_modules/css-loader/dist/runtime/noSourceMaps.js": true
+      }
+    },
+    "external:../node_modules/css-loader/dist/cjs.js??ruleSet[1].rules[1].use[1]!/private/tmp/claude-501/-Users-npereira-Documents-papers-wasm-js-sandbox-paper-submission/e5973375-f4fa-41b2-9765-3ffbd689ca49/scratchpad/ngrepo/eval-case-mlp/app/node_modules/monaco-editor/esm/vs/editor/contrib/wordHighlighter/browser/highlightDecorations.css": {
+      "packages": {
+        "external:../node_modules/css-loader/dist/runtime/api.js": true,
+        "external:../node_modules/css-loader/dist/runtime/noSourceMaps.js": true
+      }
+    },
+    "external:../node_modules/css-loader/dist/cjs.js??ruleSet[1].rules[1].use[1]!/private/tmp/claude-501/-Users-npereira-Documents-papers-wasm-js-sandbox-paper-submission/e5973375-f4fa-41b2-9765-3ffbd689ca49/scratchpad/ngrepo/eval-case-mlp/app/node_modules/monaco-editor/esm/vs/editor/contrib/zoneWidget/browser/zoneWidget.css": {
+      "packages": {
+        "external:../node_modules/css-loader/dist/runtime/api.js": true,
+        "external:../node_modules/css-loader/dist/runtime/noSourceMaps.js": true
+      }
+    },
+    "external:../node_modules/css-loader/dist/cjs.js??ruleSet[1].rules[1].use[1]!/private/tmp/claude-501/-Users-npereira-Documents-papers-wasm-js-sandbox-paper-submission/e5973375-f4fa-41b2-9765-3ffbd689ca49/scratchpad/ngrepo/eval-case-mlp/app/node_modules/monaco-editor/esm/vs/editor/standalone/browser/iPadShowKeyboard/iPadShowKeyboard.css": {
+      "packages": {
+        "external:../node_modules/css-loader/dist/runtime/api.js": true,
+        "external:../node_modules/css-loader/dist/runtime/noSourceMaps.js": true
+      }
+    },
+    "external:../node_modules/css-loader/dist/cjs.js??ruleSet[1].rules[1].use[1]!/private/tmp/claude-501/-Users-npereira-Documents-papers-wasm-js-sandbox-paper-submission/e5973375-f4fa-41b2-9765-3ffbd689ca49/scratchpad/ngrepo/eval-case-mlp/app/node_modules/monaco-editor/esm/vs/editor/standalone/browser/inspectTokens/inspectTokens.css": {
+      "packages": {
+        "external:../node_modules/css-loader/dist/runtime/api.js": true,
+        "external:../node_modules/css-loader/dist/runtime/noSourceMaps.js": true
+      }
+    },
+    "external:../node_modules/css-loader/dist/cjs.js??ruleSet[1].rules[1].use[1]!/private/tmp/claude-501/-Users-npereira-Documents-papers-wasm-js-sandbox-paper-submission/e5973375-f4fa-41b2-9765-3ffbd689ca49/scratchpad/ngrepo/eval-case-mlp/app/node_modules/monaco-editor/esm/vs/editor/standalone/browser/quickInput/standaloneQuickInput.css": {
+      "packages": {
+        "external:../node_modules/css-loader/dist/runtime/api.js": true,
+        "external:../node_modules/css-loader/dist/runtime/noSourceMaps.js": true
+      }
+    },
+    "external:../node_modules/css-loader/dist/cjs.js??ruleSet[1].rules[1].use[1]!/private/tmp/claude-501/-Users-npereira-Documents-papers-wasm-js-sandbox-paper-submission/e5973375-f4fa-41b2-9765-3ffbd689ca49/scratchpad/ngrepo/eval-case-mlp/app/node_modules/monaco-editor/esm/vs/editor/standalone/browser/standalone-tokens.css": {
+      "packages": {
+        "external:../node_modules/css-loader/dist/runtime/api.js": true,
+        "external:../node_modules/css-loader/dist/runtime/noSourceMaps.js": true
+      }
+    },
+    "external:../node_modules/css-loader/dist/cjs.js??ruleSet[1].rules[1].use[1]!/private/tmp/claude-501/-Users-npereira-Documents-papers-wasm-js-sandbox-paper-submission/e5973375-f4fa-41b2-9765-3ffbd689ca49/scratchpad/ngrepo/eval-case-mlp/app/node_modules/monaco-editor/esm/vs/platform/actionWidget/browser/actionWidget.css": {
+      "packages": {
+        "external:../node_modules/css-loader/dist/runtime/api.js": true,
+        "external:../node_modules/css-loader/dist/runtime/noSourceMaps.js": true
+      }
+    },
+    "external:../node_modules/css-loader/dist/cjs.js??ruleSet[1].rules[1].use[1]!/private/tmp/claude-501/-Users-npereira-Documents-papers-wasm-js-sandbox-paper-submission/e5973375-f4fa-41b2-9765-3ffbd689ca49/scratchpad/ngrepo/eval-case-mlp/app/node_modules/monaco-editor/esm/vs/platform/actions/browser/menuEntryActionViewItem.css": {
+      "packages": {
+        "external:../node_modules/css-loader/dist/runtime/api.js": true,
+        "external:../node_modules/css-loader/dist/runtime/noSourceMaps.js": true
+      }
+    },
+    "external:../node_modules/css-loader/dist/cjs.js??ruleSet[1].rules[1].use[1]!/private/tmp/claude-501/-Users-npereira-Documents-papers-wasm-js-sandbox-paper-submission/e5973375-f4fa-41b2-9765-3ffbd689ca49/scratchpad/ngrepo/eval-case-mlp/app/node_modules/monaco-editor/esm/vs/platform/opener/browser/link.css": {
+      "packages": {
+        "external:../node_modules/css-loader/dist/runtime/api.js": true,
+        "external:../node_modules/css-loader/dist/runtime/noSourceMaps.js": true
+      }
+    },
+    "external:../node_modules/css-loader/dist/cjs.js??ruleSet[1].rules[1].use[1]!/private/tmp/claude-501/-Users-npereira-Documents-papers-wasm-js-sandbox-paper-submission/e5973375-f4fa-41b2-9765-3ffbd689ca49/scratchpad/ngrepo/eval-case-mlp/app/node_modules/monaco-editor/esm/vs/platform/quickinput/browser/media/quickInput.css": {
+      "packages": {
+        "external:../node_modules/css-loader/dist/runtime/api.js": true,
+        "external:../node_modules/css-loader/dist/runtime/noSourceMaps.js": true
+      }
+    },
+    "external:../node_modules/css-loader/dist/cjs.js??ruleSet[1].rules[1].use[1]!/private/tmp/claude-501/-Users-npereira-Documents-papers-wasm-js-sandbox-paper-submission/e5973375-f4fa-41b2-9765-3ffbd689ca49/scratchpad/ngrepo/eval-case-mlp/app/node_modules/monaco-editor/esm/vs/platform/severityIcon/browser/media/severityIcon.css": {
+      "packages": {
+        "external:../node_modules/css-loader/dist/runtime/api.js": true,
+        "external:../node_modules/css-loader/dist/runtime/noSourceMaps.js": true
+      }
+    },
+    "external:../node_modules/style-loader/dist/runtime/insertBySelector.js": {
+      "globals": {
+        "HTMLIFrameElement": true,
+        "document.querySelector": true
+      }
+    },
+    "external:../node_modules/style-loader/dist/runtime/insertStyleElement.js": {
+      "globals": {
+        "document.createElement": true
+      }
+    },
+    "external:../node_modules/style-loader/dist/runtime/setAttributesWithoutAttributes.js": {
+      "globals": {
+        "__webpack_nonce__": true
+      }
+    },
+    "external:../node_modules/style-loader/dist/runtime/styleDomAPI.js": {
+      "globals": {
+        "btoa": true,
+        "document": true
+      }
+    },
+    "external:../node_modules/style-loader/dist/runtime/styleTagTransform.js": {
+      "globals": {
+        "document.createTextNode": true
+      }
+    },
+    "mermaid>katex": {
+      "globals": {
+        "console": true,
+        "document": true
+      }
+    },
+    "mermaid>cytoscape-cose-bilkent>cose-base>layout-base": {
+      "globals": {
+        "Dimension": true,
+        "DimensionD": true,
+        "Layout": true,
+        "Point": true,
+        "define": true,
+        "update": true
+      }
+    },
+    "mermaid>dagre-d3-es>lodash-es": {
+      "globals": {
+        "exports": true,
+        "module": true
+      }
+    },
+    "marked": {
+      "globals": {
+        "console.error": true
+      }
+    },
+    "mermaid": {
+      "globals": {
+        "Buffer.from": true,
+        "CSS": true,
+        "CSSStyleSheet": true,
+        "HTMLElement": true,
+        "Image": true,
+        "Intl.Segmenter": true,
+        "MathMLElement": true,
+        "Option": true,
+        "SVGGraphicsElement": true,
+        "TextEncoder": true,
+        "__mermaidProfiler": "write",
+        "addEventListener": true,
+        "atob": true,
+        "btoa": true,
+        "c": true,
+        "console": true,
+        "document": true,
+        "getComputedStyle": true,
+        "injected": "write",
+        "location": true,
+        "mermaidCaptureSizes": true,
+        "open": true,
+        "performance": true,
+        "profiler.begin": true,
+        "profiler.end": true,
+        "profiler.span": true,
+        "profiler.start": true,
+        "profiler.stop": true,
+        "profiler.tickSync": true,
+        "profiler2.tickSync": true,
+        "queueMicrotask": true,
+        "screen.availWidth": true,
+        "scrollX": true,
+        "scrollY": true,
+        "setTimeout": true,
+        "structuredClone": true,
+        "vi.fn": true
+      },
+      "packages": {
+        "mermaid>@braintree/sanitize-url": true,
+        "mermaid>@iconify/utils": true,
+        "mermaid>@mermaid-js/parser": true,
+        "mermaid>@upsetjs/venn.js": true,
+        "mermaid>chevrotain": true,
+        "mermaid>cytoscape-cose-bilkent": true,
+        "mermaid>cytoscape-fcose": true,
+        "mermaid>cytoscape": true,
+        "mermaid>d3-sankey": true,
+        "mermaid>d3": true,
+        "mermaid>dagre-d3-es": true,
+        "mermaid>dayjs": true,
+        "dompurify": true,
+        "mermaid>elkjs": true,
+        "mermaid>es-toolkit": true,
+        "mermaid>katex": true,
+        "mermaid>khroma": true,
+        "marked": true,
+        "mermaid>roughjs": true,
+        "mermaid>stylis": true,
+        "mermaid>ts-dedent": true,
+        "mermaid>uuid": true
+      }
+    },
+    "monaco-editor": {
+      "globals": {
+        "AggregateError": true,
+        "Blob": true,
+        "Buffer": true,
+        "ClipboardItem": true,
+        "DOMParser": true,
+        "Element": true,
+        "FinalizationRegistry": true,
+        "Float32Array": true,
+        "HTMLAnchorElement": true,
+        "HTMLElement": true,
+        "IntersectionObserver": true,
+        "Intl.Collator": true,
+        "Intl.NumberFormat": true,
+        "Intl.Segmenter": true,
+        "KeyboardEvent": true,
+        "MonacoEnvironment": true,
+        "MouseEvent": true,
+        "MutationObserver": true,
+        "Node": true,
+        "ResizeObserver": true,
+        "SVGElement": true,
+        "TextDecoder": true,
+        "UIEvent": true,
+        "URL": true,
+        "URLSearchParams": true,
+        "WeakRef": true,
+        "Worker": true,
+        "_VSCODE_FILE_ROOT": true,
+        "_VSCODE_NLS_LANGUAGE": true,
+        "_VSCODE_NLS_MESSAGES": true,
+        "__require": true,
+        "cancelIdleCallback": true,
+        "clearInterval": true,
+        "clearTimeout": true,
+        "console.assert": true,
+        "console.error": true,
+        "console.info": true,
+        "console.log": true,
+        "console.trace": true,
+        "console.warn": true,
+        "crossOriginIsolated": true,
+        "crypto": true,
+        "define": true,
+        "document": true,
+        "exports": true,
+        "module": true,
+        "monaco": "write",
+        "navigator": true,
+        "origin": true,
+        "performance": true,
+        "process": true,
+        "queueMicrotask": true,
+        "requestIdleCallback": true,
+        "require": true,
+        "requirejs": true,
+        "setInterval": true,
+        "setTimeout": true,
+        "trustedTypes.createPolicy": true,
+        "vscode": true,
+        "workerttPolicy": true
+      },
+      "packages": {
+        "external:../empty-module.cjs": true,
+        "external:../node_modules/css-loader/dist/cjs.js??ruleSet[1].rules[1].use[1]!/private/tmp/claude-501/-Users-npereira-Documents-papers-wasm-js-sandbox-paper-submission/e5973375-f4fa-41b2-9765-3ffbd689ca49/scratchpad/ngrepo/eval-case-mlp/app/node_modules/monaco-editor/esm/vs/base/browser/ui/actionbar/actionbar.css": true,
+        "external:../node_modules/css-loader/dist/cjs.js??ruleSet[1].rules[1].use[1]!/private/tmp/claude-501/-Users-npereira-Documents-papers-wasm-js-sandbox-paper-submission/e5973375-f4fa-41b2-9765-3ffbd689ca49/scratchpad/ngrepo/eval-case-mlp/app/node_modules/monaco-editor/esm/vs/base/browser/ui/aria/aria.css": true,
+        "external:../node_modules/css-loader/dist/cjs.js??ruleSet[1].rules[1].use[1]!/private/tmp/claude-501/-Users-npereira-Documents-papers-wasm-js-sandbox-paper-submission/e5973375-f4fa-41b2-9765-3ffbd689ca49/scratchpad/ngrepo/eval-case-mlp/app/node_modules/monaco-editor/esm/vs/base/browser/ui/button/button.css": true,
+        "external:../node_modules/css-loader/dist/cjs.js??ruleSet[1].rules[1].use[1]!/private/tmp/claude-501/-Users-npereira-Documents-papers-wasm-js-sandbox-paper-submission/e5973375-f4fa-41b2-9765-3ffbd689ca49/scratchpad/ngrepo/eval-case-mlp/app/node_modules/monaco-editor/esm/vs/base/browser/ui/codicons/codicon/codicon-modifiers.css": true,
+        "external:../node_modules/css-loader/dist/cjs.js??ruleSet[1].rules[1].use[1]!/private/tmp/claude-501/-Users-npereira-Documents-papers-wasm-js-sandbox-paper-submission/e5973375-f4fa-41b2-9765-3ffbd689ca49/scratchpad/ngrepo/eval-case-mlp/app/node_modules/monaco-editor/esm/vs/base/browser/ui/codicons/codicon/codicon.css": true,
+        "external:../node_modules/css-loader/dist/cjs.js??ruleSet[1].rules[1].use[1]!/private/tmp/claude-501/-Users-npereira-Documents-papers-wasm-js-sandbox-paper-submission/e5973375-f4fa-41b2-9765-3ffbd689ca49/scratchpad/ngrepo/eval-case-mlp/app/node_modules/monaco-editor/esm/vs/base/browser/ui/contextview/contextview.css": true,
+        "external:../node_modules/css-loader/dist/cjs.js??ruleSet[1].rules[1].use[1]!/private/tmp/claude-501/-Users-npereira-Documents-papers-wasm-js-sandbox-paper-submission/e5973375-f4fa-41b2-9765-3ffbd689ca49/scratchpad/ngrepo/eval-case-mlp/app/node_modules/monaco-editor/esm/vs/base/browser/ui/countBadge/countBadge.css": true,
+        "external:../node_modules/css-loader/dist/cjs.js??ruleSet[1].rules[1].use[1]!/private/tmp/claude-501/-Users-npereira-Documents-papers-wasm-js-sandbox-paper-submission/e5973375-f4fa-41b2-9765-3ffbd689ca49/scratchpad/ngrepo/eval-case-mlp/app/node_modules/monaco-editor/esm/vs/base/browser/ui/dropdown/dropdown.css": true,
+        "external:../node_modules/css-loader/dist/cjs.js??ruleSet[1].rules[1].use[1]!/private/tmp/claude-501/-Users-npereira-Documents-papers-wasm-js-sandbox-paper-submission/e5973375-f4fa-41b2-9765-3ffbd689ca49/scratchpad/ngrepo/eval-case-mlp/app/node_modules/monaco-editor/esm/vs/base/browser/ui/findinput/findInput.css": true,
+        "external:../node_modules/css-loader/dist/cjs.js??ruleSet[1].rules[1].use[1]!/private/tmp/claude-501/-Users-npereira-Documents-papers-wasm-js-sandbox-paper-submission/e5973375-f4fa-41b2-9765-3ffbd689ca49/scratchpad/ngrepo/eval-case-mlp/app/node_modules/monaco-editor/esm/vs/base/browser/ui/hover/hoverWidget.css": true,
+        "external:../node_modules/css-loader/dist/cjs.js??ruleSet[1].rules[1].use[1]!/private/tmp/claude-501/-Users-npereira-Documents-papers-wasm-js-sandbox-paper-submission/e5973375-f4fa-41b2-9765-3ffbd689ca49/scratchpad/ngrepo/eval-case-mlp/app/node_modules/monaco-editor/esm/vs/base/browser/ui/iconLabel/iconlabel.css": true,
+        "external:../node_modules/css-loader/dist/cjs.js??ruleSet[1].rules[1].use[1]!/private/tmp/claude-501/-Users-npereira-Documents-papers-wasm-js-sandbox-paper-submission/e5973375-f4fa-41b2-9765-3ffbd689ca49/scratchpad/ngrepo/eval-case-mlp/app/node_modules/monaco-editor/esm/vs/base/browser/ui/inputbox/inputBox.css": true,
+        "external:../node_modules/css-loader/dist/cjs.js??ruleSet[1].rules[1].use[1]!/private/tmp/claude-501/-Users-npereira-Documents-papers-wasm-js-sandbox-paper-submission/e5973375-f4fa-41b2-9765-3ffbd689ca49/scratchpad/ngrepo/eval-case-mlp/app/node_modules/monaco-editor/esm/vs/base/browser/ui/keybindingLabel/keybindingLabel.css": true,
+        "external:../node_modules/css-loader/dist/cjs.js??ruleSet[1].rules[1].use[1]!/private/tmp/claude-501/-Users-npereira-Documents-papers-wasm-js-sandbox-paper-submission/e5973375-f4fa-41b2-9765-3ffbd689ca49/scratchpad/ngrepo/eval-case-mlp/app/node_modules/monaco-editor/esm/vs/base/browser/ui/list/list.css": true,
+        "external:../node_modules/css-loader/dist/cjs.js??ruleSet[1].rules[1].use[1]!/private/tmp/claude-501/-Users-npereira-Documents-papers-wasm-js-sandbox-paper-submission/e5973375-f4fa-41b2-9765-3ffbd689ca49/scratchpad/ngrepo/eval-case-mlp/app/node_modules/monaco-editor/esm/vs/base/browser/ui/mouseCursor/mouseCursor.css": true,
+        "external:../node_modules/css-loader/dist/cjs.js??ruleSet[1].rules[1].use[1]!/private/tmp/claude-501/-Users-npereira-Documents-papers-wasm-js-sandbox-paper-submission/e5973375-f4fa-41b2-9765-3ffbd689ca49/scratchpad/ngrepo/eval-case-mlp/app/node_modules/monaco-editor/esm/vs/base/browser/ui/progressbar/progressbar.css": true,
+        "external:../node_modules/css-loader/dist/cjs.js??ruleSet[1].rules[1].use[1]!/private/tmp/claude-501/-Users-npereira-Documents-papers-wasm-js-sandbox-paper-submission/e5973375-f4fa-41b2-9765-3ffbd689ca49/scratchpad/ngrepo/eval-case-mlp/app/node_modules/monaco-editor/esm/vs/base/browser/ui/sash/sash.css": true,
+        "external:../node_modules/css-loader/dist/cjs.js??ruleSet[1].rules[1].use[1]!/private/tmp/claude-501/-Users-npereira-Documents-papers-wasm-js-sandbox-paper-submission/e5973375-f4fa-41b2-9765-3ffbd689ca49/scratchpad/ngrepo/eval-case-mlp/app/node_modules/monaco-editor/esm/vs/base/browser/ui/scrollbar/media/scrollbars.css": true,
+        "external:../node_modules/css-loader/dist/cjs.js??ruleSet[1].rules[1].use[1]!/private/tmp/claude-501/-Users-npereira-Documents-papers-wasm-js-sandbox-paper-submission/e5973375-f4fa-41b2-9765-3ffbd689ca49/scratchpad/ngrepo/eval-case-mlp/app/node_modules/monaco-editor/esm/vs/base/browser/ui/selectBox/selectBox.css": true,
+        "external:../node_modules/css-loader/dist/cjs.js??ruleSet[1].rules[1].use[1]!/private/tmp/claude-501/-Users-npereira-Documents-papers-wasm-js-sandbox-paper-submission/e5973375-f4fa-41b2-9765-3ffbd689ca49/scratchpad/ngrepo/eval-case-mlp/app/node_modules/monaco-editor/esm/vs/base/browser/ui/selectBox/selectBoxCustom.css": true,
+        "external:../node_modules/css-loader/dist/cjs.js??ruleSet[1].rules[1].use[1]!/private/tmp/claude-501/-Users-npereira-Documents-papers-wasm-js-sandbox-paper-submission/e5973375-f4fa-41b2-9765-3ffbd689ca49/scratchpad/ngrepo/eval-case-mlp/app/node_modules/monaco-editor/esm/vs/base/browser/ui/splitview/splitview.css": true,
+        "external:../node_modules/css-loader/dist/cjs.js??ruleSet[1].rules[1].use[1]!/private/tmp/claude-501/-Users-npereira-Documents-papers-wasm-js-sandbox-paper-submission/e5973375-f4fa-41b2-9765-3ffbd689ca49/scratchpad/ngrepo/eval-case-mlp/app/node_modules/monaco-editor/esm/vs/base/browser/ui/table/table.css": true,
+        "external:../node_modules/css-loader/dist/cjs.js??ruleSet[1].rules[1].use[1]!/private/tmp/claude-501/-Users-npereira-Documents-papers-wasm-js-sandbox-paper-submission/e5973375-f4fa-41b2-9765-3ffbd689ca49/scratchpad/ngrepo/eval-case-mlp/app/node_modules/monaco-editor/esm/vs/base/browser/ui/toggle/toggle.css": true,
+        "external:../node_modules/css-loader/dist/cjs.js??ruleSet[1].rules[1].use[1]!/private/tmp/claude-501/-Users-npereira-Documents-papers-wasm-js-sandbox-paper-submission/e5973375-f4fa-41b2-9765-3ffbd689ca49/scratchpad/ngrepo/eval-case-mlp/app/node_modules/monaco-editor/esm/vs/base/browser/ui/toolbar/toolbar.css": true,
+        "external:../node_modules/css-loader/dist/cjs.js??ruleSet[1].rules[1].use[1]!/private/tmp/claude-501/-Users-npereira-Documents-papers-wasm-js-sandbox-paper-submission/e5973375-f4fa-41b2-9765-3ffbd689ca49/scratchpad/ngrepo/eval-case-mlp/app/node_modules/monaco-editor/esm/vs/base/browser/ui/tree/media/tree.css": true,
+        "external:../node_modules/css-loader/dist/cjs.js??ruleSet[1].rules[1].use[1]!/private/tmp/claude-501/-Users-npereira-Documents-papers-wasm-js-sandbox-paper-submission/e5973375-f4fa-41b2-9765-3ffbd689ca49/scratchpad/ngrepo/eval-case-mlp/app/node_modules/monaco-editor/esm/vs/editor/browser/controller/textAreaHandler.css": true,
+        "external:../node_modules/css-loader/dist/cjs.js??ruleSet[1].rules[1].use[1]!/private/tmp/claude-501/-Users-npereira-Documents-papers-wasm-js-sandbox-paper-submission/e5973375-f4fa-41b2-9765-3ffbd689ca49/scratchpad/ngrepo/eval-case-mlp/app/node_modules/monaco-editor/esm/vs/editor/browser/services/hoverService/hover.css": true,
+        "external:../node_modules/css-loader/dist/cjs.js??ruleSet[1].rules[1].use[1]!/private/tmp/claude-501/-Users-npereira-Documents-papers-wasm-js-sandbox-paper-submission/e5973375-f4fa-41b2-9765-3ffbd689ca49/scratchpad/ngrepo/eval-case-mlp/app/node_modules/monaco-editor/esm/vs/editor/browser/viewParts/blockDecorations/blockDecorations.css": true,
+        "external:../node_modules/css-loader/dist/cjs.js??ruleSet[1].rules[1].use[1]!/private/tmp/claude-501/-Users-npereira-Documents-papers-wasm-js-sandbox-paper-submission/e5973375-f4fa-41b2-9765-3ffbd689ca49/scratchpad/ngrepo/eval-case-mlp/app/node_modules/monaco-editor/esm/vs/editor/browser/viewParts/currentLineHighlight/currentLineHighlight.css": true,
+        "external:../node_modules/css-loader/dist/cjs.js??ruleSet[1].rules[1].use[1]!/private/tmp/claude-501/-Users-npereira-Documents-papers-wasm-js-sandbox-paper-submission/e5973375-f4fa-41b2-9765-3ffbd689ca49/scratchpad/ngrepo/eval-case-mlp/app/node_modules/monaco-editor/esm/vs/editor/browser/viewParts/decorations/decorations.css": true,
+        "external:../node_modules/css-loader/dist/cjs.js??ruleSet[1].rules[1].use[1]!/private/tmp/claude-501/-Users-npereira-Documents-papers-wasm-js-sandbox-paper-submission/e5973375-f4fa-41b2-9765-3ffbd689ca49/scratchpad/ngrepo/eval-case-mlp/app/node_modules/monaco-editor/esm/vs/editor/browser/viewParts/glyphMargin/glyphMargin.css": true,
+        "external:../node_modules/css-loader/dist/cjs.js??ruleSet[1].rules[1].use[1]!/private/tmp/claude-501/-Users-npereira-Documents-papers-wasm-js-sandbox-paper-submission/e5973375-f4fa-41b2-9765-3ffbd689ca49/scratchpad/ngrepo/eval-case-mlp/app/node_modules/monaco-editor/esm/vs/editor/browser/viewParts/indentGuides/indentGuides.css": true,
+        "external:../node_modules/css-loader/dist/cjs.js??ruleSet[1].rules[1].use[1]!/private/tmp/claude-501/-Users-npereira-Documents-papers-wasm-js-sandbox-paper-submission/e5973375-f4fa-41b2-9765-3ffbd689ca49/scratchpad/ngrepo/eval-case-mlp/app/node_modules/monaco-editor/esm/vs/editor/browser/viewParts/lineNumbers/lineNumbers.css": true,
+        "external:../node_modules/css-loader/dist/cjs.js??ruleSet[1].rules[1].use[1]!/private/tmp/claude-501/-Users-npereira-Documents-papers-wasm-js-sandbox-paper-submission/e5973375-f4fa-41b2-9765-3ffbd689ca49/scratchpad/ngrepo/eval-case-mlp/app/node_modules/monaco-editor/esm/vs/editor/browser/viewParts/lines/viewLines.css": true,
+        "external:../node_modules/css-loader/dist/cjs.js??ruleSet[1].rules[1].use[1]!/private/tmp/claude-501/-Users-npereira-Documents-papers-wasm-js-sandbox-paper-submission/e5973375-f4fa-41b2-9765-3ffbd689ca49/scratchpad/ngrepo/eval-case-mlp/app/node_modules/monaco-editor/esm/vs/editor/browser/viewParts/linesDecorations/linesDecorations.css": true,
+        "external:../node_modules/css-loader/dist/cjs.js??ruleSet[1].rules[1].use[1]!/private/tmp/claude-501/-Users-npereira-Documents-papers-wasm-js-sandbox-paper-submission/e5973375-f4fa-41b2-9765-3ffbd689ca49/scratchpad/ngrepo/eval-case-mlp/app/node_modules/monaco-editor/esm/vs/editor/browser/viewParts/margin/margin.css": true,
+        "external:../node_modules/css-loader/dist/cjs.js??ruleSet[1].rules[1].use[1]!/private/tmp/claude-501/-Users-npereira-Documents-papers-wasm-js-sandbox-paper-submission/e5973375-f4fa-41b2-9765-3ffbd689ca49/scratchpad/ngrepo/eval-case-mlp/app/node_modules/monaco-editor/esm/vs/editor/browser/viewParts/marginDecorations/marginDecorations.css": true,
+        "external:../node_modules/css-loader/dist/cjs.js??ruleSet[1].rules[1].use[1]!/private/tmp/claude-501/-Users-npereira-Documents-papers-wasm-js-sandbox-paper-submission/e5973375-f4fa-41b2-9765-3ffbd689ca49/scratchpad/ngrepo/eval-case-mlp/app/node_modules/monaco-editor/esm/vs/editor/browser/viewParts/minimap/minimap.css": true,
+        "external:../node_modules/css-loader/dist/cjs.js??ruleSet[1].rules[1].use[1]!/private/tmp/claude-501/-Users-npereira-Documents-papers-wasm-js-sandbox-paper-submission/e5973375-f4fa-41b2-9765-3ffbd689ca49/scratchpad/ngrepo/eval-case-mlp/app/node_modules/monaco-editor/esm/vs/editor/browser/viewParts/overlayWidgets/overlayWidgets.css": true,
+        "external:../node_modules/css-loader/dist/cjs.js??ruleSet[1].rules[1].use[1]!/private/tmp/claude-501/-Users-npereira-Documents-papers-wasm-js-sandbox-paper-submission/e5973375-f4fa-41b2-9765-3ffbd689ca49/scratchpad/ngrepo/eval-case-mlp/app/node_modules/monaco-editor/esm/vs/editor/browser/viewParts/rulers/rulers.css": true,
+        "external:../node_modules/css-loader/dist/cjs.js??ruleSet[1].rules[1].use[1]!/private/tmp/claude-501/-Users-npereira-Documents-papers-wasm-js-sandbox-paper-submission/e5973375-f4fa-41b2-9765-3ffbd689ca49/scratchpad/ngrepo/eval-case-mlp/app/node_modules/monaco-editor/esm/vs/editor/browser/viewParts/scrollDecoration/scrollDecoration.css": true,
+        "external:../node_modules/css-loader/dist/cjs.js??ruleSet[1].rules[1].use[1]!/private/tmp/claude-501/-Users-npereira-Documents-papers-wasm-js-sandbox-paper-submission/e5973375-f4fa-41b2-9765-3ffbd689ca49/scratchpad/ngrepo/eval-case-mlp/app/node_modules/monaco-editor/esm/vs/editor/browser/viewParts/selections/selections.css": true,
+        "external:../node_modules/css-loader/dist/cjs.js??ruleSet[1].rules[1].use[1]!/private/tmp/claude-501/-Users-npereira-Documents-papers-wasm-js-sandbox-paper-submission/e5973375-f4fa-41b2-9765-3ffbd689ca49/scratchpad/ngrepo/eval-case-mlp/app/node_modules/monaco-editor/esm/vs/editor/browser/viewParts/viewCursors/viewCursors.css": true,
+        "external:../node_modules/css-loader/dist/cjs.js??ruleSet[1].rules[1].use[1]!/private/tmp/claude-501/-Users-npereira-Documents-papers-wasm-js-sandbox-paper-submission/e5973375-f4fa-41b2-9765-3ffbd689ca49/scratchpad/ngrepo/eval-case-mlp/app/node_modules/monaco-editor/esm/vs/editor/browser/viewParts/whitespace/whitespace.css": true,
+        "external:../node_modules/css-loader/dist/cjs.js??ruleSet[1].rules[1].use[1]!/private/tmp/claude-501/-Users-npereira-Documents-papers-wasm-js-sandbox-paper-submission/e5973375-f4fa-41b2-9765-3ffbd689ca49/scratchpad/ngrepo/eval-case-mlp/app/node_modules/monaco-editor/esm/vs/editor/browser/widget/codeEditor/editor.css": true,
+        "external:../node_modules/css-loader/dist/cjs.js??ruleSet[1].rules[1].use[1]!/private/tmp/claude-501/-Users-npereira-Documents-papers-wasm-js-sandbox-paper-submission/e5973375-f4fa-41b2-9765-3ffbd689ca49/scratchpad/ngrepo/eval-case-mlp/app/node_modules/monaco-editor/esm/vs/editor/browser/widget/diffEditor/components/accessibleDiffViewer.css": true,
+        "external:../node_modules/css-loader/dist/cjs.js??ruleSet[1].rules[1].use[1]!/private/tmp/claude-501/-Users-npereira-Documents-papers-wasm-js-sandbox-paper-submission/e5973375-f4fa-41b2-9765-3ffbd689ca49/scratchpad/ngrepo/eval-case-mlp/app/node_modules/monaco-editor/esm/vs/editor/browser/widget/diffEditor/style.css": true,
+        "external:../node_modules/css-loader/dist/cjs.js??ruleSet[1].rules[1].use[1]!/private/tmp/claude-501/-Users-npereira-Documents-papers-wasm-js-sandbox-paper-submission/e5973375-f4fa-41b2-9765-3ffbd689ca49/scratchpad/ngrepo/eval-case-mlp/app/node_modules/monaco-editor/esm/vs/editor/browser/widget/markdownRenderer/browser/renderedMarkdown.css": true,
+        "external:../node_modules/css-loader/dist/cjs.js??ruleSet[1].rules[1].use[1]!/private/tmp/claude-501/-Users-npereira-Documents-papers-wasm-js-sandbox-paper-submission/e5973375-f4fa-41b2-9765-3ffbd689ca49/scratchpad/ngrepo/eval-case-mlp/app/node_modules/monaco-editor/esm/vs/editor/browser/widget/multiDiffEditor/style.css": true,
+        "external:../node_modules/css-loader/dist/cjs.js??ruleSet[1].rules[1].use[1]!/private/tmp/claude-501/-Users-npereira-Documents-papers-wasm-js-sandbox-paper-submission/e5973375-f4fa-41b2-9765-3ffbd689ca49/scratchpad/ngrepo/eval-case-mlp/app/node_modules/monaco-editor/esm/vs/editor/contrib/anchorSelect/browser/anchorSelect.css": true,
+        "external:../node_modules/css-loader/dist/cjs.js??ruleSet[1].rules[1].use[1]!/private/tmp/claude-501/-Users-npereira-Documents-papers-wasm-js-sandbox-paper-submission/e5973375-f4fa-41b2-9765-3ffbd689ca49/scratchpad/ngrepo/eval-case-mlp/app/node_modules/monaco-editor/esm/vs/editor/contrib/bracketMatching/browser/bracketMatching.css": true,
+        "external:../node_modules/css-loader/dist/cjs.js??ruleSet[1].rules[1].use[1]!/private/tmp/claude-501/-Users-npereira-Documents-papers-wasm-js-sandbox-paper-submission/e5973375-f4fa-41b2-9765-3ffbd689ca49/scratchpad/ngrepo/eval-case-mlp/app/node_modules/monaco-editor/esm/vs/editor/contrib/codeAction/browser/lightBulbWidget.css": true,
+        "external:../node_modules/css-loader/dist/cjs.js??ruleSet[1].rules[1].use[1]!/private/tmp/claude-501/-Users-npereira-Documents-papers-wasm-js-sandbox-paper-submission/e5973375-f4fa-41b2-9765-3ffbd689ca49/scratchpad/ngrepo/eval-case-mlp/app/node_modules/monaco-editor/esm/vs/editor/contrib/codelens/browser/codelensWidget.css": true,
+        "external:../node_modules/css-loader/dist/cjs.js??ruleSet[1].rules[1].use[1]!/private/tmp/claude-501/-Users-npereira-Documents-papers-wasm-js-sandbox-paper-submission/e5973375-f4fa-41b2-9765-3ffbd689ca49/scratchpad/ngrepo/eval-case-mlp/app/node_modules/monaco-editor/esm/vs/editor/contrib/colorPicker/browser/colorPicker.css": true,
+        "external:../node_modules/css-loader/dist/cjs.js??ruleSet[1].rules[1].use[1]!/private/tmp/claude-501/-Users-npereira-Documents-papers-wasm-js-sandbox-paper-submission/e5973375-f4fa-41b2-9765-3ffbd689ca49/scratchpad/ngrepo/eval-case-mlp/app/node_modules/monaco-editor/esm/vs/editor/contrib/dnd/browser/dnd.css": true,
+        "external:../node_modules/css-loader/dist/cjs.js??ruleSet[1].rules[1].use[1]!/private/tmp/claude-501/-Users-npereira-Documents-papers-wasm-js-sandbox-paper-submission/e5973375-f4fa-41b2-9765-3ffbd689ca49/scratchpad/ngrepo/eval-case-mlp/app/node_modules/monaco-editor/esm/vs/editor/contrib/dropOrPasteInto/browser/postEditWidget.css": true,
+        "external:../node_modules/css-loader/dist/cjs.js??ruleSet[1].rules[1].use[1]!/private/tmp/claude-501/-Users-npereira-Documents-papers-wasm-js-sandbox-paper-submission/e5973375-f4fa-41b2-9765-3ffbd689ca49/scratchpad/ngrepo/eval-case-mlp/app/node_modules/monaco-editor/esm/vs/editor/contrib/find/browser/findOptionsWidget.css": true,
+        "external:../node_modules/css-loader/dist/cjs.js??ruleSet[1].rules[1].use[1]!/private/tmp/claude-501/-Users-npereira-Documents-papers-wasm-js-sandbox-paper-submission/e5973375-f4fa-41b2-9765-3ffbd689ca49/scratchpad/ngrepo/eval-case-mlp/app/node_modules/monaco-editor/esm/vs/editor/contrib/find/browser/findWidget.css": true,
+        "external:../node_modules/css-loader/dist/cjs.js??ruleSet[1].rules[1].use[1]!/private/tmp/claude-501/-Users-npereira-Documents-papers-wasm-js-sandbox-paper-submission/e5973375-f4fa-41b2-9765-3ffbd689ca49/scratchpad/ngrepo/eval-case-mlp/app/node_modules/monaco-editor/esm/vs/editor/contrib/folding/browser/folding.css": true,
+        "external:../node_modules/css-loader/dist/cjs.js??ruleSet[1].rules[1].use[1]!/private/tmp/claude-501/-Users-npereira-Documents-papers-wasm-js-sandbox-paper-submission/e5973375-f4fa-41b2-9765-3ffbd689ca49/scratchpad/ngrepo/eval-case-mlp/app/node_modules/monaco-editor/esm/vs/editor/contrib/gotoError/browser/media/gotoErrorWidget.css": true,
+        "external:../node_modules/css-loader/dist/cjs.js??ruleSet[1].rules[1].use[1]!/private/tmp/claude-501/-Users-npereira-Documents-papers-wasm-js-sandbox-paper-submission/e5973375-f4fa-41b2-9765-3ffbd689ca49/scratchpad/ngrepo/eval-case-mlp/app/node_modules/monaco-editor/esm/vs/editor/contrib/gotoSymbol/browser/link/goToDefinitionAtPosition.css": true,
+        "external:../node_modules/css-loader/dist/cjs.js??ruleSet[1].rules[1].use[1]!/private/tmp/claude-501/-Users-npereira-Documents-papers-wasm-js-sandbox-paper-submission/e5973375-f4fa-41b2-9765-3ffbd689ca49/scratchpad/ngrepo/eval-case-mlp/app/node_modules/monaco-editor/esm/vs/editor/contrib/gotoSymbol/browser/peek/referencesWidget.css": true,
+        "external:../node_modules/css-loader/dist/cjs.js??ruleSet[1].rules[1].use[1]!/private/tmp/claude-501/-Users-npereira-Documents-papers-wasm-js-sandbox-paper-submission/e5973375-f4fa-41b2-9765-3ffbd689ca49/scratchpad/ngrepo/eval-case-mlp/app/node_modules/monaco-editor/esm/vs/editor/contrib/hover/browser/hover.css": true,
+        "external:../node_modules/css-loader/dist/cjs.js??ruleSet[1].rules[1].use[1]!/private/tmp/claude-501/-Users-npereira-Documents-papers-wasm-js-sandbox-paper-submission/e5973375-f4fa-41b2-9765-3ffbd689ca49/scratchpad/ngrepo/eval-case-mlp/app/node_modules/monaco-editor/esm/vs/editor/contrib/inPlaceReplace/browser/inPlaceReplace.css": true,
+        "external:../node_modules/css-loader/dist/cjs.js??ruleSet[1].rules[1].use[1]!/private/tmp/claude-501/-Users-npereira-Documents-papers-wasm-js-sandbox-paper-submission/e5973375-f4fa-41b2-9765-3ffbd689ca49/scratchpad/ngrepo/eval-case-mlp/app/node_modules/monaco-editor/esm/vs/editor/contrib/inlineCompletions/browser/hintsWidget/inlineCompletionsHintsWidget.css": true,
+        "external:../node_modules/css-loader/dist/cjs.js??ruleSet[1].rules[1].use[1]!/private/tmp/claude-501/-Users-npereira-Documents-papers-wasm-js-sandbox-paper-submission/e5973375-f4fa-41b2-9765-3ffbd689ca49/scratchpad/ngrepo/eval-case-mlp/app/node_modules/monaco-editor/esm/vs/editor/contrib/inlineCompletions/browser/view/ghostTextView.css": true,
+        "external:../node_modules/css-loader/dist/cjs.js??ruleSet[1].rules[1].use[1]!/private/tmp/claude-501/-Users-npereira-Documents-papers-wasm-js-sandbox-paper-submission/e5973375-f4fa-41b2-9765-3ffbd689ca49/scratchpad/ngrepo/eval-case-mlp/app/node_modules/monaco-editor/esm/vs/editor/contrib/inlineEdit/browser/inlineEdit.css": true,
+        "external:../node_modules/css-loader/dist/cjs.js??ruleSet[1].rules[1].use[1]!/private/tmp/claude-501/-Users-npereira-Documents-papers-wasm-js-sandbox-paper-submission/e5973375-f4fa-41b2-9765-3ffbd689ca49/scratchpad/ngrepo/eval-case-mlp/app/node_modules/monaco-editor/esm/vs/editor/contrib/inlineEdit/browser/inlineEditHintsWidget.css": true,
+        "external:../node_modules/css-loader/dist/cjs.js??ruleSet[1].rules[1].use[1]!/private/tmp/claude-501/-Users-npereira-Documents-papers-wasm-js-sandbox-paper-submission/e5973375-f4fa-41b2-9765-3ffbd689ca49/scratchpad/ngrepo/eval-case-mlp/app/node_modules/monaco-editor/esm/vs/editor/contrib/inlineEdit/browser/inlineEditSideBySideWidget.css": true,
+        "external:../node_modules/css-loader/dist/cjs.js??ruleSet[1].rules[1].use[1]!/private/tmp/claude-501/-Users-npereira-Documents-papers-wasm-js-sandbox-paper-submission/e5973375-f4fa-41b2-9765-3ffbd689ca49/scratchpad/ngrepo/eval-case-mlp/app/node_modules/monaco-editor/esm/vs/editor/contrib/inlineEdits/browser/inlineEditsWidget.css": true,
+        "external:../node_modules/css-loader/dist/cjs.js??ruleSet[1].rules[1].use[1]!/private/tmp/claude-501/-Users-npereira-Documents-papers-wasm-js-sandbox-paper-submission/e5973375-f4fa-41b2-9765-3ffbd689ca49/scratchpad/ngrepo/eval-case-mlp/app/node_modules/monaco-editor/esm/vs/editor/contrib/inlineProgress/browser/inlineProgressWidget.css": true,
+        "external:../node_modules/css-loader/dist/cjs.js??ruleSet[1].rules[1].use[1]!/private/tmp/claude-501/-Users-npereira-Documents-papers-wasm-js-sandbox-paper-submission/e5973375-f4fa-41b2-9765-3ffbd689ca49/scratchpad/ngrepo/eval-case-mlp/app/node_modules/monaco-editor/esm/vs/editor/contrib/linkedEditing/browser/linkedEditing.css": true,
+        "external:../node_modules/css-loader/dist/cjs.js??ruleSet[1].rules[1].use[1]!/private/tmp/claude-501/-Users-npereira-Documents-papers-wasm-js-sandbox-paper-submission/e5973375-f4fa-41b2-9765-3ffbd689ca49/scratchpad/ngrepo/eval-case-mlp/app/node_modules/monaco-editor/esm/vs/editor/contrib/links/browser/links.css": true,
+        "external:../node_modules/css-loader/dist/cjs.js??ruleSet[1].rules[1].use[1]!/private/tmp/claude-501/-Users-npereira-Documents-papers-wasm-js-sandbox-paper-submission/e5973375-f4fa-41b2-9765-3ffbd689ca49/scratchpad/ngrepo/eval-case-mlp/app/node_modules/monaco-editor/esm/vs/editor/contrib/message/browser/messageController.css": true,
+        "external:../node_modules/css-loader/dist/cjs.js??ruleSet[1].rules[1].use[1]!/private/tmp/claude-501/-Users-npereira-Documents-papers-wasm-js-sandbox-paper-submission/e5973375-f4fa-41b2-9765-3ffbd689ca49/scratchpad/ngrepo/eval-case-mlp/app/node_modules/monaco-editor/esm/vs/editor/contrib/parameterHints/browser/parameterHints.css": true,
+        "external:../node_modules/css-loader/dist/cjs.js??ruleSet[1].rules[1].use[1]!/private/tmp/claude-501/-Users-npereira-Documents-papers-wasm-js-sandbox-paper-submission/e5973375-f4fa-41b2-9765-3ffbd689ca49/scratchpad/ngrepo/eval-case-mlp/app/node_modules/monaco-editor/esm/vs/editor/contrib/peekView/browser/media/peekViewWidget.css": true,
+        "external:../node_modules/css-loader/dist/cjs.js??ruleSet[1].rules[1].use[1]!/private/tmp/claude-501/-Users-npereira-Documents-papers-wasm-js-sandbox-paper-submission/e5973375-f4fa-41b2-9765-3ffbd689ca49/scratchpad/ngrepo/eval-case-mlp/app/node_modules/monaco-editor/esm/vs/editor/contrib/placeholderText/browser/placeholderText.css": true,
+        "external:../node_modules/css-loader/dist/cjs.js??ruleSet[1].rules[1].use[1]!/private/tmp/claude-501/-Users-npereira-Documents-papers-wasm-js-sandbox-paper-submission/e5973375-f4fa-41b2-9765-3ffbd689ca49/scratchpad/ngrepo/eval-case-mlp/app/node_modules/monaco-editor/esm/vs/editor/contrib/rename/browser/renameWidget.css": true,
+        "external:../node_modules/css-loader/dist/cjs.js??ruleSet[1].rules[1].use[1]!/private/tmp/claude-501/-Users-npereira-Documents-papers-wasm-js-sandbox-paper-submission/e5973375-f4fa-41b2-9765-3ffbd689ca49/scratchpad/ngrepo/eval-case-mlp/app/node_modules/monaco-editor/esm/vs/editor/contrib/snippet/browser/snippetSession.css": true,
+        "external:../node_modules/css-loader/dist/cjs.js??ruleSet[1].rules[1].use[1]!/private/tmp/claude-501/-Users-npereira-Documents-papers-wasm-js-sandbox-paper-submission/e5973375-f4fa-41b2-9765-3ffbd689ca49/scratchpad/ngrepo/eval-case-mlp/app/node_modules/monaco-editor/esm/vs/editor/contrib/stickyScroll/browser/stickyScroll.css": true,
+        "external:../node_modules/css-loader/dist/cjs.js??ruleSet[1].rules[1].use[1]!/private/tmp/claude-501/-Users-npereira-Documents-papers-wasm-js-sandbox-paper-submission/e5973375-f4fa-41b2-9765-3ffbd689ca49/scratchpad/ngrepo/eval-case-mlp/app/node_modules/monaco-editor/esm/vs/editor/contrib/suggest/browser/media/suggest.css": true,
+        "external:../node_modules/css-loader/dist/cjs.js??ruleSet[1].rules[1].use[1]!/private/tmp/claude-501/-Users-npereira-Documents-papers-wasm-js-sandbox-paper-submission/e5973375-f4fa-41b2-9765-3ffbd689ca49/scratchpad/ngrepo/eval-case-mlp/app/node_modules/monaco-editor/esm/vs/editor/contrib/symbolIcons/browser/symbolIcons.css": true,
+        "external:../node_modules/css-loader/dist/cjs.js??ruleSet[1].rules[1].use[1]!/private/tmp/claude-501/-Users-npereira-Documents-papers-wasm-js-sandbox-paper-submission/e5973375-f4fa-41b2-9765-3ffbd689ca49/scratchpad/ngrepo/eval-case-mlp/app/node_modules/monaco-editor/esm/vs/editor/contrib/unicodeHighlighter/browser/bannerController.css": true,
+        "external:../node_modules/css-loader/dist/cjs.js??ruleSet[1].rules[1].use[1]!/private/tmp/claude-501/-Users-npereira-Documents-papers-wasm-js-sandbox-paper-submission/e5973375-f4fa-41b2-9765-3ffbd689ca49/scratchpad/ngrepo/eval-case-mlp/app/node_modules/monaco-editor/esm/vs/editor/contrib/unicodeHighlighter/browser/unicodeHighlighter.css": true,
+        "external:../node_modules/css-loader/dist/cjs.js??ruleSet[1].rules[1].use[1]!/private/tmp/claude-501/-Users-npereira-Documents-papers-wasm-js-sandbox-paper-submission/e5973375-f4fa-41b2-9765-3ffbd689ca49/scratchpad/ngrepo/eval-case-mlp/app/node_modules/monaco-editor/esm/vs/editor/contrib/wordHighlighter/browser/highlightDecorations.css": true,
+        "external:../node_modules/css-loader/dist/cjs.js??ruleSet[1].rules[1].use[1]!/private/tmp/claude-501/-Users-npereira-Documents-papers-wasm-js-sandbox-paper-submission/e5973375-f4fa-41b2-9765-3ffbd689ca49/scratchpad/ngrepo/eval-case-mlp/app/node_modules/monaco-editor/esm/vs/editor/contrib/zoneWidget/browser/zoneWidget.css": true,
+        "external:../node_modules/css-loader/dist/cjs.js??ruleSet[1].rules[1].use[1]!/private/tmp/claude-501/-Users-npereira-Documents-papers-wasm-js-sandbox-paper-submission/e5973375-f4fa-41b2-9765-3ffbd689ca49/scratchpad/ngrepo/eval-case-mlp/app/node_modules/monaco-editor/esm/vs/editor/standalone/browser/iPadShowKeyboard/iPadShowKeyboard.css": true,
+        "external:../node_modules/css-loader/dist/cjs.js??ruleSet[1].rules[1].use[1]!/private/tmp/claude-501/-Users-npereira-Documents-papers-wasm-js-sandbox-paper-submission/e5973375-f4fa-41b2-9765-3ffbd689ca49/scratchpad/ngrepo/eval-case-mlp/app/node_modules/monaco-editor/esm/vs/editor/standalone/browser/inspectTokens/inspectTokens.css": true,
+        "external:../node_modules/css-loader/dist/cjs.js??ruleSet[1].rules[1].use[1]!/private/tmp/claude-501/-Users-npereira-Documents-papers-wasm-js-sandbox-paper-submission/e5973375-f4fa-41b2-9765-3ffbd689ca49/scratchpad/ngrepo/eval-case-mlp/app/node_modules/monaco-editor/esm/vs/editor/standalone/browser/quickInput/standaloneQuickInput.css": true,
+        "external:../node_modules/css-loader/dist/cjs.js??ruleSet[1].rules[1].use[1]!/private/tmp/claude-501/-Users-npereira-Documents-papers-wasm-js-sandbox-paper-submission/e5973375-f4fa-41b2-9765-3ffbd689ca49/scratchpad/ngrepo/eval-case-mlp/app/node_modules/monaco-editor/esm/vs/editor/standalone/browser/standalone-tokens.css": true,
+        "external:../node_modules/css-loader/dist/cjs.js??ruleSet[1].rules[1].use[1]!/private/tmp/claude-501/-Users-npereira-Documents-papers-wasm-js-sandbox-paper-submission/e5973375-f4fa-41b2-9765-3ffbd689ca49/scratchpad/ngrepo/eval-case-mlp/app/node_modules/monaco-editor/esm/vs/platform/actionWidget/browser/actionWidget.css": true,
+        "external:../node_modules/css-loader/dist/cjs.js??ruleSet[1].rules[1].use[1]!/private/tmp/claude-501/-Users-npereira-Documents-papers-wasm-js-sandbox-paper-submission/e5973375-f4fa-41b2-9765-3ffbd689ca49/scratchpad/ngrepo/eval-case-mlp/app/node_modules/monaco-editor/esm/vs/platform/actions/browser/menuEntryActionViewItem.css": true,
+        "external:../node_modules/css-loader/dist/cjs.js??ruleSet[1].rules[1].use[1]!/private/tmp/claude-501/-Users-npereira-Documents-papers-wasm-js-sandbox-paper-submission/e5973375-f4fa-41b2-9765-3ffbd689ca49/scratchpad/ngrepo/eval-case-mlp/app/node_modules/monaco-editor/esm/vs/platform/opener/browser/link.css": true,
+        "external:../node_modules/css-loader/dist/cjs.js??ruleSet[1].rules[1].use[1]!/private/tmp/claude-501/-Users-npereira-Documents-papers-wasm-js-sandbox-paper-submission/e5973375-f4fa-41b2-9765-3ffbd689ca49/scratchpad/ngrepo/eval-case-mlp/app/node_modules/monaco-editor/esm/vs/platform/quickinput/browser/media/quickInput.css": true,
+        "external:../node_modules/css-loader/dist/cjs.js??ruleSet[1].rules[1].use[1]!/private/tmp/claude-501/-Users-npereira-Documents-papers-wasm-js-sandbox-paper-submission/e5973375-f4fa-41b2-9765-3ffbd689ca49/scratchpad/ngrepo/eval-case-mlp/app/node_modules/monaco-editor/esm/vs/platform/severityIcon/browser/media/severityIcon.css": true,
+        "external:../node_modules/style-loader/dist/runtime/injectStylesIntoStyleTag.js": true,
+        "external:../node_modules/style-loader/dist/runtime/insertBySelector.js": true,
+        "external:../node_modules/style-loader/dist/runtime/insertStyleElement.js": true,
+        "external:../node_modules/style-loader/dist/runtime/setAttributesWithoutAttributes.js": true,
+        "external:../node_modules/style-loader/dist/runtime/styleDomAPI.js": true,
+        "external:../node_modules/style-loader/dist/runtime/styleTagTransform.js": true
+      }
+    },
+    "mermaid>roughjs": {
+      "globals": {
+        "document": true
+      }
+    },
+    "storehouse-js": {
+      "globals": {
+        "deleteItem": true,
+        "localStorage": true,
+        "sessionStorage": true
+      }
+    },
+    "mermaid>uuid": {
+      "globals": {
+        "crypto.getRandomValues": true,
+        "crypto.randomUUID": true
+      }
+    }
+  }
+}

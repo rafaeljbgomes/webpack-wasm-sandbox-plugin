@@ -86,3 +86,27 @@ instead of succeeding silently. The LavaMoat rows of the checker experiment are
 therefore not measured for this app. The sandbox-versus-native result does not
 depend on them. Note that `policy.json` is never produced, so `lavamoat-policies/`
 does not exist.
+
+## Tampering under LavaMoat (added after review 7)
+
+`@lavamoat/webpack` 3.0.2 needed four changes unrelated to Marked before it
+could build and run this application (all in LavaMoat mode only, see
+`build.cjs` and `build-variants.cjs`): `monaco-editor`'s `editorSimpleWorker.js`
+is replaced by an empty stub (`empty-module.cjs`); css-loader's `url()`
+inlining is off; `css-loader` and `style-loader` are copied into the app's
+`node_modules` and listed in its manifest; and every browser global
+(`window-globals.json`, 996 names) plus the loader packages is granted to
+`monaco-editor`, `mermaid`, `dompurify`, and the root package by
+`policy-override.json`. Marked gets only what the policy under test gives it.
+
+    node output-integrity/build-variants.cjs pol-clean pol-regen pol-reviewed \
+        t-lavamoat-clean t-lavamoat-regen t-lavamoat-regen-reviewed b-lavamoat
+    RUNS=5 RESULTS=tamper-lavamoat-results.json node output-integrity/attack.mjs \
+        b-lavamoat t-lavamoat-clean t-lavamoat-regen t-lavamoat-regen-reviewed
+
+Results (Chrome 158, 5 runs, identical): clean policy 0 script / 3 exfil
+(T1, T2 absent); policy regenerated from the compromised release 9 / 4
+(applied); regenerated policy reviewed 0 / 3 (absent). Genuine Marked renders
+under LavaMoat but Mermaid's diagram does not (it mutates `Math.random`).
+`tamper-lavamoat.log` also holds the native and sandbox anchor rows
+reproduced in Chrome 158 (9 / 4 and 0 / 3).
