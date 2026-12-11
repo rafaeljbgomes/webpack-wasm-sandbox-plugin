@@ -1,0 +1,174 @@
+{
+ "chrome": "158.0.8127.91",
+ "summary": {
+  "strip-ansi|1": {
+   "trials": 100,
+   "A": {
+    "correct": 100
+   },
+   "bOk": 100,
+   "hostOk": 100,
+   "bMemUnchanged": 100,
+   "warmFail": 0
+  },
+  "strip-ansi|16": {
+   "trials": 100,
+   "A": {
+    "correct": 91,
+    "wasm-trap": 7,
+    "js-exception": 2
+   },
+   "bOk": 100,
+   "hostOk": 100,
+   "bMemUnchanged": 100,
+   "warmFail": 0
+  },
+  "strip-ansi|256": {
+   "trials": 100,
+   "A": {
+    "correct": 41,
+    "js-exception": 34,
+    "wasm-trap": 21,
+    "wrong-result": 4
+   },
+   "bOk": 100,
+   "hostOk": 100,
+   "bMemUnchanged": 100,
+   "warmFail": 0
+  },
+  "strip-ansi|4096": {
+   "trials": 100,
+   "A": {
+    "wasm-trap": 81,
+    "js-exception": 16,
+    "hang": 3
+   },
+   "bOk": 97,
+   "hostOk": 97,
+   "bMemUnchanged": 97,
+   "warmFail": 0
+  },
+  "strip-ansi|all": {
+   "trials": 20,
+   "A": {
+    "wasm-trap": 20
+   },
+   "bOk": 20,
+   "hostOk": 20,
+   "bMemUnchanged": 20,
+   "warmFail": 0
+  },
+  "lodash|1": {
+   "trials": 100,
+   "A": {
+    "correct": 100
+   },
+   "bOk": 100,
+   "hostOk": 100,
+   "bMemUnchanged": 100,
+   "warmFail": 0
+  },
+  "lodash|16": {
+   "trials": 100,
+   "A": {
+    "correct": 100
+   },
+   "bOk": 100,
+   "hostOk": 100,
+   "bMemUnchanged": 100,
+   "warmFail": 0
+  },
+  "lodash|256": {
+   "trials": 100,
+   "A": {
+    "correct": 69,
+    "wasm-trap": 8,
+    "js-exception": 21,
+    "wrong-result": 2
+   },
+   "bOk": 100,
+   "hostOk": 100,
+   "bMemUnchanged": 100,
+   "warmFail": 0
+  },
+  "lodash|4096": {
+   "trials": 100,
+   "A": {
+    "wasm-trap": 56,
+    "js-exception": 44
+   },
+   "bOk": 100,
+   "hostOk": 100,
+   "bMemUnchanged": 100,
+   "warmFail": 0
+  },
+  "lodash|all": {
+   "trials": 20,
+   "A": {
+    "wasm-trap": 20
+   },
+   "bOk": 20,
+   "hostOk": 20,
+   "bMemUnchanged": 20,
+   "warmFail": 0
+  },
+  "marked|1": {
+   "trials": 100,
+   "A": {
+    "correct": 100
+   },
+   "bOk": 100,
+   "hostOk": 100,
+   "bMemUnchanged": 100,
+   "warmFail": 0
+  },
+  "marked|16": {
+   "trials": 100,
+   "A": {
+    "correct": 91,
+    "wasm-trap": 3,
+    "js-exception": 6
+   },
+   "bOk": 100,
+   "hostOk": 100,
+   "bMemUnchanged": 100,
+   "warmFail": 0
+  },
+  "marked|256": {
+   "trials": 100,
+   "A": {
+    "js-exception": 52,
+    "wasm-trap": 31,
+    "correct": 16,
+    "wrong-result": 1
+   },
+   "bOk": 100,
+   "hostOk": 100,
+   "bMemUnchanged": 100,
+   "warmFail": 0
+  },
+  "marked|4096": {
+   "trials": 100,
+   "A": {
+    "wasm-trap": 68,
+    "js-exception": 31,
+    "wrong-result": 1
+   },
+   "bOk": 100,
+   "hostOk": 100,
+   "bMemUnchanged": 100,
+   "warmFail": 0
+  },
+  "marked|all": {
+   "trials": 20,
+   "A": {
+    "wasm-trap": 20
+   },
+   "bOk": 20,
+   "hostOk": 20,
+   "bMemUnchanged": 20,
+   "warmFail": 0
+  }
+ }
+}
+finished

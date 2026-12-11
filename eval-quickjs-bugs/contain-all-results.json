@@ -1,0 +1,46 @@
+{
+ "trials": 40,
+ "bugs": {
+  "b477": {
+   "completed": 40,
+   "wasmTrap": 0,
+   "quickjsException": 0,
+   "bystanderMemoryChanged": 0,
+   "bystanderWrong": 0,
+   "hostCanaryChanged": 0,
+   "detail": [
+    {
+     "runs": 160
+    }
+   ]
+  },
+  "b478": {
+   "completed": 40,
+   "wasmTrap": 0,
+   "quickjsException": 0,
+   "bystanderMemoryChanged": 0,
+   "bystanderWrong": 0,
+   "hostCanaryChanged": 0,
+   "detail": [
+    {
+     "runs": 200,
+     "lengthOverEmptyBuffer": 200
+    }
+   ]
+  },
+  "b492": {
+   "completed": 40,
+   "wasmTrap": 0,
+   "quickjsException": 0,
+   "bystanderMemoryChanged": 0,
+   "bystanderWrong": 0,
+   "hostCanaryChanged": 0,
+   "detail": [
+    {
+     "runs": 200,
+     "bytes": 819200
+    }
+   ]
+  }
+ }
+}
